@@ -1,0 +1,6 @@
+{
+  "name": "Zambial Emeralds",
+  "description": "Certified Natural Loose Gemstones & Bespoke Fine Jewelry",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

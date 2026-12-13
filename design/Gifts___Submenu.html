@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zambial Emeralds — Gifts Submenu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="444dfa7e7ad57759===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#9B7B46',
+        'light-primary': '#00271E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#143D33',
+        'light-on-primary-container': '#7FA89B',
+        'light-secondary': '#765A28',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD799',
+        'light-on-secondary-container': '#795C2A',
+        'light-tertiary': '#391711',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#522C25',
+        'light-on-tertiary-container': '#C89288',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FD',
+        'light-on-background': '#1A1B1E',
+        'light-surface': '#FAF9FD',
+        'light-surface-dim': '#DBD9DD',
+        'light-surface-bright': '#FAF9FD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EFEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1B1E',
+        'light-surface-variant': '#DCE4E0',
+        'light-on-surface-variant': '#414845',
+        'light-outline': '#717975',
+        'light-outline-variant': '#C0C8C4',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F2F0F4',
+        'light-inverse-primary': '#A5CFC1',
+        'dark-primary': '#A5CFC1',
+        'dark-on-primary': '#0C372D',
+        'dark-primary-container': '#143D33',
+        'dark-on-primary-container': '#7FA89B',
+        'dark-secondary': '#E7C185',
+        'dark-on-secondary': '#432C00',
+        'dark-secondary-container': '#5C4212',
+        'dark-on-secondary-container': '#D4B075',
+        'dark-tertiary': '#F3B9AE',
+        'dark-on-tertiary': '#4B261F',
+        'dark-tertiary-container': '#522C25',
+        'dark-on-tertiary-container': '#C89288',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1B1E',
+        'dark-surface-container': '#1F1F23',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#414845',
+        'dark-on-surface-variant': '#C0C8C4',
+        'dark-outline': '#8B928F',
+        'dark-outline-variant': '#414845',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#3E665A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['42px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary py-gutter-sm px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+      <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase tracking-wider">
+        Complimentary Insured Worldwide Delivery · GIA &amp; IGI Certified
+      </span>
+      <div class="flex items-center gap-gutter-lg">
+        <span data-design-text-token="label-sm" class="font-body text-label-sm">
+          Speak with a Gemologist: +1 (212) 575-1672
+        </span>
+        <a href="../home/Home.html#bespoke" data-design-text-token="label-sm" class="font-body text-label-sm underline underline-offset-4 hover:text-light-inverse-primary">
+          Book Private Viewing
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin">
+      <div class="grid grid-cols-3 items-center py-gutter-md">
+        <div class="flex items-center gap-gutter-lg">
+          <a href="../home/Home.html#bespoke" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary uppercase tracking-wider whitespace-nowrap">
+            Appointments
+          </a>
+          <a href="../home/Home.html#journal" data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary uppercase tracking-wider whitespace-nowrap">
+            The Journal
+          </a>
+        </div>
+
+        <div class="flex items-center justify-center">
+          <a href="../home/Home.html" class="inline-flex items-center justify-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgX_MhWHahmAzI5hkjmjO-y9FmisJmDYV2_H8Dbth3toxGsHhFv3TM-1cqTHqVHFVHTl4i8G5riHywZ18NRKf--s5UBpd1RTmJTmVtYXOZr0MRBy9UGSRqDf1ZehfYS9q2uyhSV14cMXjXWld3N4Zih-C83W48yg7u7vqv7mfGvU7NXYz_QQ9RRwQZ773qVzNOzdrE6UODX1cR4fM1v4DgMAc2Zqi6NhQUWh6CM3VvtQzwuQWffQ" alt="Zambial Emeralds — Haute Joaillerie" class="h-12 w-auto object-contain" data-stitch-original-src="80e7578e12b768c0===../../images/zambial_logo.png">
+          </a>
+        </div>
+
+        <div class="flex items-center justify-end gap-gutter-sm">
+          <button type="button" aria-label="Currency and Region" class="inline-flex items-center gap-1 px-gutter-sm py-1 rounded-sm text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">language</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">USD</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+          </button>
+          <a href="../home/Home.html#gemstone-search" aria-label="Search gemstones" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </a>
+          <button type="button" aria-label="Account" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          </button>
+          <button type="button" aria-label="Wishlist" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+          </button>
+          <button type="button" aria-label="Shopping Bag" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-1 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Bar with Gifts Active -->
+      <nav aria-label="Main navigation" class="flex items-center justify-center gap-gutter-xl py-gutter-sm border-t border-light-outline-variant">
+        <a href="../engagement-bridal-menu/EngagementBridalMenu.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Engagement &amp; Bridal</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../catalog/GemstoneCatalog.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Gemstones</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../jewelry-menu/JewelryMenu.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Jewelry</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../diamonds-menu/DiamondsMenu.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Diamonds</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <a href="../bespoke-menu/BespokeMenu.html" data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-on-surface hover:text-light-primary uppercase tracking-wider pb-1 whitespace-nowrap">
+          <span>Bespoke</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+        </a>
+        <span data-design-text-token="label-sm" class="inline-flex items-center gap-1 font-body text-label-sm text-light-primary uppercase tracking-wider border-b-2 border-light-primary pb-1 whitespace-nowrap">
+          <span>Gifts</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_less</span>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Open Gifts Submenu (Left Category Rail + Dynamic Sub-Lists + Compact Hover Image) -->
+  <main id="gifts-mega-menu" class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+    <div class="max-w-7xl mx-auto px-page-margin py-section grid grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Category Rail (Bold Main Points + Theme Text Color) -->
+      <aside class="col-span-3 flex flex-col gap-1 pr-gutter-md border-r border-light-outline-variant">
+        <button type="button" data-gifts-cat="top-gifts" data-preview-img="../../images/menu_gem_ruby_ring.jpg" data-preview-title="The Holiday Gift Guide" data-preview-sub="Top gifts under $250, $500 &amp; best sellers" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary bg-light-surface-variant transition-colors duration-state-change">
+          Top Gifts
+        </button>
+        <button type="button" data-gifts-cat="recipient" data-preview-img="../../images/bespoke_ruby_lady.jpg" data-preview-title="Gifts by Recipient" data-preview-sub="Curated pieces for Him and for Her" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Gifts by Recipient
+        </button>
+        <button type="button" data-gifts-cat="occasion" data-preview-img="../../images/bespoke_emerald_ring.jpg" data-preview-title="Gifts by Occasion" data-preview-sub="Anniversary, Birthday, Holiday &amp; Milestones" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Gifts by Occasion
+        </button>
+        <button type="button" data-gifts-cat="meaning" data-preview-img="../../images/menu_diamond_pendant.jpg" data-preview-title="Gifts with Meaning" data-preview-sub="Birthstones, Symbolic, Engravable &amp; Gold For Good" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Gifts with Meaning
+        </button>
+        <button type="button" data-gifts-cat="birthstones" data-preview-img="../../images/menu_gem_sapphire_ring.jpg" data-preview-title="Birthstones by Month" data-preview-sub="Twelve months of natural gemstones" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Birthstones by Month
+        </button>
+        <button type="button" data-gifts-cat="more-ideas" data-preview-img="../../images/menu_diamond_bracelet.jpg" data-preview-title="More Gift Ideas" data-preview-sub="Minimalist, Trendsetting, Luxe &amp; Gift Cards" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          More Gift Ideas
+        </button>
+        <button type="button" data-gifts-cat="guides" data-preview-img="../../images/menu_diff_diamond_guide.jpg" data-preview-title="Gift Guides" data-preview-sub="Expert buying guides &amp; anniversary charts" class="gifts-cat-btn text-left px-gutter-md py-gutter-sm rounded-sm font-body text-body-md font-bold text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+          Gift Guides
+        </button>
+        <a href="../catalog/GemstoneCatalog.html" class="mt-gutter-md px-gutter-md py-gutter-xs font-body text-label-md font-bold text-light-primary hover:underline">
+          Shop All Gifts &gt;
+        </a>
+      </aside>
+
+      <!-- Middle Dynamic Sub-Lists (6 cols) -->
+      <div class="col-span-6">
+        <!-- Panel 1: Top Gifts -->
+        <div data-gifts-panel="top-gifts" class="gifts-panel grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Top Gifts</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_earrings.jpg" data-preview-title="Gifts Under $250" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">sell</span><span>Gifts Under $250</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_pendant.jpg" data-preview-title="Gifts Under $500" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">sell</span><span>Gifts Under $500</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_ruby_ring.jpg" data-preview-title="Best Selling Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">auto_awesome</span><span>Best Selling Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_band_eternity.jpg" data-preview-title="Stacking Rings" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">layers</span><span>Stacking Rings</span></a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Featured Styles</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_bracelet.jpg" data-preview-title="Tennis Bracelets" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">link</span><span>Tennis Bracelets</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_pendant.jpg" data-preview-title="Charms" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">stars</span><span>Charms</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_sapphire_ring.jpg" data-preview-title="Jewelry Sets" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">category</span><span>Jewelry Sets</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/bespoke_ring_craft.jpg" data-preview-title="Watches" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">watch</span><span>Watches</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 2: Gifts by Recipient -->
+        <div data-gifts-panel="recipient" class="gifts-panel hidden grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Gifts by Recipient</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_band_men.jpg" data-preview-title="Gifts For Him" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">person</span><span>Gifts For Him</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/bespoke_ruby_lady.jpg" data-preview-title="Gifts For Her" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">face_3</span><span>Gifts For Her</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 3: Gifts by Occasion -->
+        <div data-gifts-panel="occasion" class="gifts-panel hidden grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Gifts by Occasion</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_ruby_ring.jpg" data-preview-title="Holiday Gift Guide" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">menu_book</span><span>Holiday Gift Guide</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_band_eternity.jpg" data-preview-title="Anniversary Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">favorite</span><span>Anniversary Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_aquamarine_ring.jpg" data-preview-title="Birthday Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">celebration</span><span>Birthday Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diff_bridal.jpg" data-preview-title="Bridal Party Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">celebration</span><span>Bridal Party Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/bespoke_emerald_ring.jpg" data-preview-title="Milestone Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">celebration</span><span>Milestone Gifts</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 4: Gifts with Meaning -->
+        <div data-gifts-panel="meaning" class="gifts-panel hidden grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Gifts with Meaning</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_sapphire_ring.jpg" data-preview-title="Birthstone Jewelry" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">diamond</span><span>Birthstone Jewelry</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_pendant.jpg" data-preview-title="Symbolic &amp; Religious Jewelry" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">volunteer_activism</span><span>Symbolic &amp; Religious Jewelry</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_band_couples.jpg" data-preview-title="Engravable Jewelry" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">edit</span><span>Engravable Jewelry</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/bespoke_ring_craft.jpg" data-preview-title="Gold For Good" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">eco</span><span>Gold For Good</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 5: Birthstones by Month -->
+        <div data-gifts-panel="birthstones" class="gifts-panel hidden grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">January – June</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_ruby_ring.jpg" data-preview-title="Jan - Garnet" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtyVXg-91-f_pus6CRBSelrNL3Dx9e7upySO5UOgv4ITSim2KPMaJrq3DDDyr4DN5Rr0-5uTDufRTii3RiizmGiMASavFz-3C3A_NBRSPZKIe17GSOLXfMoSDq29eMXLHTIYjly8bU7mW71H5GI7am4nLx67WI6Y7GI4zYSbzDBtHsO4PvClhSMMbQRiQ6OhnuI4P3ekxAZyBKlaKQhn-sInGHKRrwYPEWwSANlqkkjghVR11EdSk38A" alt class="w-4 h-4 object-contain" data-stitch-original-src="38fbd1371bd58a60===../../images/gem_cutout_ruby.png"><span>Jan - Garnet</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_tanzanite_ring.jpg" data-preview-title="Feb - Amethyst" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZ2A0n40aPzua9zBDl-fw1HQoaMrf2C114BKeM-C_X1goCuQhcU6l_HjLPFE_oiuXYePqLsXtKyZdJ-7uRSP6BPwx3xBqzaBGg5pCFHcOOqW43pzVIJUiFIYpdXqhB8LNooitokmmjWXh10VQZ0fX8KCzIGdwJ-Eor1S5597qNfJQLoE_wUAGj6Dr7dJQY8hAaOAZXMq1RLO49Tp_-qxF1IjAlYWfowsU_VbbEOle0YUwg95rZ-FB5CJdyuAWe" alt class="w-4 h-4 object-contain" data-stitch-original-src="9ba9799b5707c29a===../../images/gem_cutout_tanzanite.png"><span>Feb - Amethyst</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html?type=Aquamarine" data-preview-img="../../images/menu_gem_aquamarine_ring.jpg" data-preview-title="Mar - Aquamarine" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5l3CWby6ZPisLzt3RApekq68GNcZtbIeQhMXKsHQXexsHg9jotDIRFMFyN8v8gxJIksLK3PbIVuLoa9cgtYDpQbSZ8b2V5k12Dxf9PE8WS-D7uHdi5llprZu6NZw1HZPhuR6M2Wli9Mfx-AIjprpkTDLPIU_u452stDd27RC3Z28OIPnM4p9bC1bVx8iVZDxJxQju2TxiBYL4-MiL2y1Dj1gd5mHJ30ZtIHzcwOw23AeFhbz6xwrTj82QkquSGlY" alt class="w-4 h-4 object-contain" data-stitch-original-src="9c3405ba24ca3688===../../images/gem_cutout_aquamarine.png"><span>Mar - Aquamarine</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html?type=Diamond" data-preview-img="../../images/menu_diamonds_feature.jpg" data-preview-title="Apr - Diamond" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">diamond</span><span>Apr - Diamond</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html?type=Emerald" data-preview-img="../../images/menu_gem_emerald_ring.jpg" data-preview-title="May - Emerald" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuG5-RV9ZuquRsNivNfrCLnUHvnv5OJCouzOLAkNfunRShn4E3H4P7WX6BRQoCAWaHjYsuO9PFLWJYtSylX4Boy3qfClRXiCshl1SGM74PjAvNhJVe7A1hHq8Sb0gtZO37BwPKbJl_jb5lBOggKaG5KCjVT92L5fWMdor4-o-QjXjdcCdF0U5R5JG9i9LbzYTBs9eaVi31fjTaTwHPGGe5mlSs6rEOsgsC09kBmxKHnqcAyedPQai0zKNANcQ" alt class="w-4 h-4 object-contain" data-stitch-original-src="c74d5eeed0653156===../../images/gem_cutout_emerald.png"><span>May - Emerald</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_earrings.jpg" data-preview-title="Jun - Pearl" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">circle</span><span>Jun - Pearl</span>
+            </a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">July – December</p>
+            <a href="../catalog/GemstoneCatalog.html?type=Ruby" data-preview-img="../../images/menu_gem_ruby_ring.jpg" data-preview-title="Jul - Ruby" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAtyVXg-91-f_pus6CRBSelrNL3Dx9e7upySO5UOgv4ITSim2KPMaJrq3DDDyr4DN5Rr0-5uTDufRTii3RiizmGiMASavFz-3C3A_NBRSPZKIe17GSOLXfMoSDq29eMXLHTIYjly8bU7mW71H5GI7am4nLx67WI6Y7GI4zYSbzDBtHsO4PvClhSMMbQRiQ6OhnuI4P3ekxAZyBKlaKQhn-sInGHKRrwYPEWwSANlqkkjghVR11EdSk38A" alt class="w-4 h-4 object-contain" data-stitch-original-src="38fbd1371bd58a60===../../images/gem_cutout_ruby.png"><span>Jul - Ruby</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html?type=Peridot" data-preview-img="../../images/menu_gem_emerald_ring.jpg" data-preview-title="Aug - Peridot" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAt0Oar4Hvh8tceUqjyKkrBuL07H-PX18uVLFr7rtruQe8dPV_Jt_DOu_zinBX3Ty8CD273eBD8uDQ-il4rXFOr6-tPnU_bYyASqxJPmd71fqoGN5h8hcE-qHfraEutjDSnT4OaoZ05XUvfqsd9GmXzSrW0ZO8DetlnYpF-b2VbaxyBx01wAq83KndQt7NYRjJWqhhA39vv8Q_EQxj6DbpCKkWB5lse-3yv7I8rYk0dvWRXv2jweP1p1UHiiOI" alt class="w-4 h-4 object-contain" data-stitch-original-src="44eab6b840bac7ae===../../images/gem_cutout_peridot.png"><span>Aug - Peridot</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html?type=Sapphire" data-preview-img="../../images/menu_gem_sapphire_ring.jpg" data-preview-title="Sep - Sapphire" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4p9Zo97TNjDZC9KHkS4raQq-89RgxaRUF8hZAreZHwcr7w6md5Ogeyg97UgcvnHRRxfIKN8kJ7OLxWyCwgeZ1QB76ltEgBTeV_JM_TLA11dUNXHQBK8FACaB1s-hWWKhhwW7iylzApBBPpP2KYmFIfcZvQjZGSbq-VE0sN2zdUfLPCc_rfW5JKhSKJzJxD2l-gzvlapySDBzNqbtxCoeUvOUrghwP8bzzcFO7WojznmDY_8o7Q0Xf5bS4os6h" alt class="w-4 h-4 object-contain" data-stitch-original-src="14c9b8c720817113===../../images/gem_cutout_sapphire.png"><span>Sep - Sapphire</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/gem_padparadscha_oval.jpg" data-preview-title="Oct - Opal" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW5O4R1zkwNenCa4ny9QTx9kGKVS7CxTDbpNJm_fgkJWcLuFpHyjXXBOgjdowrl3YPKwt8wz3ctPluZWf_Um5pYcgqT8zpvIG-b8SbQGOMdo2qiynEHBL15Pu1LlTp6OKyJ-K3vU81KekUPJ3wBUOV-lKwWV0MnGB3oUEncZX2I63N88ah1UVjOepFmvFxDtAsVc60q_Sxwi11ApjXvTqMtlezjhwCkH8NMkEqaZwaUwLqYGt5kZulgLd-d69pRwNn" alt class="w-4 h-4 object-contain" data-stitch-original-src="7cf62979953ad39a===../../images/gem_cutout_padparadscha.png"><span>Oct - Opal</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_topaz_ring.jpg" data-preview-title="Nov - Citrine" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">diamond</span><span>Nov - Citrine</span>
+            </a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_gem_topaz_ring.jpg" data-preview-title="Dec - Topaz" class="gifts-sub-link inline-flex items-center gap-gutter-sm font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHY04nZR7Pa8JfdOW5udGcy8YbuJq4jcx8kRadDS4qTAqkpNjWqSIRK3rNzYaLjkgeBh2HPnCMpjX-CgSswjhbmarVfHejHJFOgcPdXa9ovpXGklc8MKzvAU5pAmF4G-L1BjP1ZICMB7FCvva-k-w-qLHb7TmKrIFJjJmMqMNWB-acmsUqsOG7R77Y-9x9FRbJM9bE3_FdXlrLdMXpQ5Y3LjNa-mxsj7n7GcN6RGZfg0G5g7vJ0ZmpAmfTfSk" alt class="w-4 h-4 object-contain" data-stitch-original-src="7c85efb172484ac1===../../images/gem_cutout_paraiba.png"><span>Dec - Topaz</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Panel 6: More Gift Ideas -->
+        <div data-gifts-panel="more-ideas" class="gifts-panel hidden grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">More Gift Ideas</p>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_earrings.jpg" data-preview-title="Minimalist Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">brightness_low</span><span>Minimalist Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/menu_diamond_color.jpg" data-preview-title="Trendsetting Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">auto_awesome</span><span>Trendsetting Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/bespoke_sapphire_lady.jpg" data-preview-title="Luxe Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">auto_awesome</span><span>Luxe Gifts</span></a>
+            <a href="../catalog/GemstoneCatalog.html" data-preview-img="../../images/bespoke_ring_craft.jpg" data-preview-title="Gift Cards" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">sell</span><span>Gift Cards</span></a>
+          </div>
+        </div>
+
+        <!-- Panel 7: Gift Guides -->
+        <div data-gifts-panel="guides" class="gifts-panel hidden grid grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface uppercase tracking-wider mb-gutter-xs">Gift Guides</p>
+            <a href="../home/Home.html#journal" data-preview-img="../../images/menu_diff_diamond_guide.jpg" data-preview-title="How to Choose Jewelry for a Gift" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">menu_book</span><span>How to Choose Jewelry for a Gift</span></a>
+            <a href="../home/Home.html#journal" data-preview-img="../../images/menu_gem_ruby_ring.jpg" data-preview-title="10 Best Holiday Jewelry Gifts" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">menu_book</span><span>10 Best Holiday Jewelry Gifts</span></a>
+            <a href="../home/Home.html#journal" data-preview-img="../../images/menu_band_eternity.jpg" data-preview-title="Anniversary Gifts by Year" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">favorite</span><span>Anniversary Gifts by Year</span></a>
+            <a href="../home/Home.html#journal" data-preview-img="../../images/menu_diamond_pendant.jpg" data-preview-title="Push Present Ideas" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">menu_book</span><span>Push Present Ideas</span></a>
+            <a href="../home/Home.html#journal" data-preview-img="../../images/menu_gem_sapphire_ring.jpg" data-preview-title="Birthstone Chart" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">menu_book</span><span>Birthstone Chart</span></a>
+            <a href="../home/Home.html#journal" data-preview-img="../../images/menu_gem_emerald_ring.jpg" data-preview-title="Zodiac Birthstones" class="flex items-center gap-gutter-sm gifts-sub-link font-body text-body-md text-light-on-surface-variant hover:text-light-primary py-0.5"><span class="material-symbols-outlined text-body-md text-light-on-surface-variant shrink-0" aria-hidden="true">menu_book</span><span>Zodiac Birthstones</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Right Preview Image Card (3 cols) -->
+      <div class="col-span-3 flex flex-col gap-gutter-sm border-l border-light-outline-variant pl-gutter-lg">
+        <div class="w-full h-52 overflow-hidden rounded-sm bg-light-surface-container">
+          <img id="gifts-menu-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDj3aRC4hplP39_b59DQHgl9q5hqLP68EKqCdSYMlP3emK-OOkwjvmrFG4bGD9vKxJ7SCij77XhPlpOpqrkVQRSdQAdA29xrsmfzH4Harjmk5sw3kegdig1cpDe5GhrTSAwZRQLDXU3a8K5MEaWVnFo7TwzvSUtEX6BxRpaXStJWaF5Z3wsor2PKZxTTynf3vBwQ83cOawso8ocEzNjhMeCpVe0OoariWPhPrS12-VzXgAftrEwYHqkZaPU0A" alt="The Holiday Gift Guide" class="w-full h-full object-cover transition-opacity duration-state-change" data-stitch-original-src="8643df85327e9a5e===../../images/menu_gem_ruby_ring.jpg">
+        </div>
+        <div class="flex flex-col gap-1">
+          <p id="gifts-menu-preview-title" data-design-text-token="title-md" class="font-display text-title-md text-light-on-surface">The Holiday Gift Guide</p>
+          <p id="gifts-menu-preview-sub" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Curated fine jewelry gifts — Shop Now</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var catBtns = document.querySelectorAll('.gifts-cat-btn');
+      var panels = document.querySelectorAll('.gifts-panel');
+      var previewImg = document.getElementById('gifts-menu-preview-img');
+      var previewTitle = document.getElementById('gifts-menu-preview-title');
+      var previewSub = document.getElementById('gifts-menu-preview-sub');
+
+      function updatePreview(el) {
+        var img = el.getAttribute('data-preview-img');
+        var title = el.getAttribute('data-preview-title');
+        var sub = el.getAttribute('data-preview-sub');
+        if (previewImg && img) {
+          previewImg.src = img;
+          previewImg.alt = title || 'Gifts preview';
+        }
+        if (previewTitle && title) previewTitle.textContent = title;
+        if (previewSub) previewSub.textContent = sub || 'Curated fine jewelry gifts — Shop Now';
+      }
+
+      function activateCategory(catKey, btnEl) {
+        catBtns.forEach(function (b) {
+          b.classList.remove('bg-light-surface-variant');
+        });
+        if (btnEl) {
+          btnEl.classList.add('bg-light-surface-variant');
+        }
+        panels.forEach(function (p) {
+          if (p.getAttribute('data-gifts-panel') === catKey) {
+            p.classList.remove('hidden');
+          } else {
+            p.classList.add('hidden');
+          }
+        });
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener('mouseenter', function () {
+          activateCategory(btn.getAttribute('data-gifts-cat'), btn);
+          updatePreview(btn);
+        });
+        btn.addEventListener('click', function () {
+          activateCategory(btn.getAttribute('data-gifts-cat'), btn);
+          updatePreview(btn);
+        });
+      });
+
+      document.querySelectorAll('.gifts-sub-link').forEach(function (link) {
+        link.addEventListener('mouseenter', function () { updatePreview(link); });
+        link.addEventListener('focus', function () { updatePreview(link); });
+      });
+    })();
+  </script>
+
+
+</body></html>
