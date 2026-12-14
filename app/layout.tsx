@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Cormorant, Lato, Red_Hat_Mono } from 'next/font/google';
 import './globals.css';
+import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { StoreProvider } from '@/components/StoreContext';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
@@ -9,40 +10,36 @@ import { ModalsAndDrawers } from '@/components/ModalsAndDrawers';
 const cormorant = Cormorant({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
-  style: ['normal', 'italic'],
   variable: '--font-cormorant',
-  display: 'swap',
 });
 
 const lato = Lato({
   subsets: ['latin'],
-  weight: ['300', '400', '700'],
+  weight: ['400', '700'],
   variable: '--font-lato',
-  display: 'swap',
 });
 
 const redHatMono = Red_Hat_Mono({
   subsets: ['latin'],
-  weight: ['400', '500'],
+  weight: ['400', '500', '600'],
   variable: '--font-red-hat-mono',
-  display: 'swap',
 });
 
 export const metadata: Metadata = {
-  title: 'Zambial Emeralds — Certified Loose Gemstones & Bespoke Fine Jewelry',
+  title: 'Zambial Emeralds | Certified Natural Loose Gemstones & Bespoke Fine Jewelry',
   description:
-    'Explore over 14,000 GIA, IGI, and AGL certified natural loose emeralds, rubies, sapphires, and diamonds—or commission a bespoke heirloom setting.',
+    'Certified natural Zambian emeralds, unheated Ceylon sapphires, Mozambique rubies, and bespoke Three-Step Ring Atelier in New York.',
   openGraph: {
-    title: 'Zambial Emeralds — Certified Loose Gemstones & Bespoke Fine Jewelry',
+    title: 'Zambial Emeralds | Certified Natural Loose Gemstones & Bespoke Fine Jewelry',
     description:
-      'Explore over 14,000 GIA, IGI, and AGL certified natural loose emeralds, rubies, sapphires, and diamonds—or commission a bespoke heirloom setting.',
+      'Certified natural Zambian emeralds, unheated Ceylon sapphires, Mozambique rubies, and bespoke Three-Step Ring Atelier in New York.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Zambial Emeralds — Certified Loose Gemstones & Bespoke Fine Jewelry',
+    title: 'Zambial Emeralds | Certified Natural Loose Gemstones & Bespoke Fine Jewelry',
     description:
-      'Explore over 14,000 GIA, IGI, and AGL certified natural loose emeralds, rubies, sapphires, and diamonds—or commission a bespoke heirloom setting.',
+      'Certified natural Zambian emeralds, unheated Ceylon sapphires, Mozambique rubies, and bespoke Three-Step Ring Atelier in New York.',
   },
 };
 
@@ -52,13 +49,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       lang="en"
       className={`${cormorant.variable} ${lato.variable} ${redHatMono.variable}`}
     >
-      <body className="bg-light-surface text-light-on-surface antialiased min-h-screen flex flex-col">
-        <StoreProvider>
-          <Header />
-          <div className="flex-1">{children}</div>
-          <Footer />
-          <ModalsAndDrawers />
-        </StoreProvider>
+      <body
+        suppressHydrationWarning
+        className="font-body bg-light-surface text-light-on-surface antialiased selection:bg-light-primary selection:text-light-on-primary"
+      >
+        <ErrorBoundary>
+          <StoreProvider>
+            <div className="min-h-screen flex flex-col">
+              <Header />
+              <main className="flex-1">{children}</main>
+              <Footer />
+            </div>
+            <ModalsAndDrawers />
+          </StoreProvider>
+        </ErrorBoundary>
       </body>
     </html>
   );

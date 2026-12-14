@@ -1,0 +1,216 @@
+{
+  "entities": {
+    "AdminDoc": {
+      "title": "AdminDoc",
+      "description": "Authorized salon administrator record.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID of the administrator" },
+        "email": { "type": "string", "format": "email", "description": "Verified administrator email" },
+        "grantedAt": { "type": "string", "format": "date-time", "description": "Server timestamp when admin access was granted" }
+      },
+      "required": ["uid", "email", "grantedAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private collector profile stored per authenticated client.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 180 },
+        "photoURL": { "type": "string", "maxLength": 500 },
+        "preferredCurrency": { "type": "string", "enum": ["USD", "EUR", "GBP", "CAD"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email", "preferredCurrency", "createdAt", "updatedAt"]
+    },
+    "SavedDesign": {
+      "title": "SavedDesign",
+      "description": "Bespoke 3-step custom ring or pendant configuration saved by a client.",
+      "type": "object",
+      "properties": {
+        "designId": { "type": "string", "maxLength": 128 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "centerStoneSku": { "type": "string", "maxLength": 64 },
+        "centerStoneTitle": { "type": "string", "maxLength": 180 },
+        "carat": { "type": "number" },
+        "settingStyle": {
+          "type": "string",
+          "enum": ["Solitaire", "French-Cut Halo", "Three-Stone", "Cathedral Vintage", "Bezel Modern"]
+        },
+        "metalType": {
+          "type": "string",
+          "enum": ["Platinum 950", "18K Yellow Gold", "18K Rose Gold", "18K White Gold"]
+        },
+        "sideStones": {
+          "type": "string",
+          "enum": ["None", "Tapered Baguette Diamonds", "French-Cut Pavé", "Trillion Natural Diamonds"]
+        },
+        "ringSize": { "type": "string", "maxLength": 16 },
+        "engraving": { "type": "string", "maxLength": 24 },
+        "stonePriceUsd": { "type": "number" },
+        "settingPriceUsd": { "type": "number" },
+        "totalPriceUsd": { "type": "number" },
+        "status": { "type": "string", "enum": ["draft", "commissioned", "archived"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "designId",
+        "ownerId",
+        "centerStoneSku",
+        "centerStoneTitle",
+        "carat",
+        "settingStyle",
+        "metalType",
+        "sideStones",
+        "ringSize",
+        "engraving",
+        "stonePriceUsd",
+        "settingPriceUsd",
+        "totalPriceUsd",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "Cloud-saved loose gemstone in a collector's shortlist.",
+      "type": "object",
+      "properties": {
+        "sku": { "type": "string", "maxLength": 64 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 180 },
+        "type": { "type": "string", "maxLength": 40 },
+        "shape": { "type": "string", "maxLength": 40 },
+        "carat": { "type": "number" },
+        "cert": { "type": "string", "enum": ["GIA", "AGL", "IGI"] },
+        "priceUsd": { "type": "number" },
+        "img": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["sku", "ownerId", "title", "type", "shape", "carat", "cert", "priceUsd", "img", "createdAt", "updatedAt"]
+    },
+    "AppointmentBooking": {
+      "title": "AppointmentBooking",
+      "description": "Private 1-on-1 gemological video or Fifth Avenue salon booking.",
+      "type": "object",
+      "properties": {
+        "appointmentId": { "type": "string", "maxLength": 128 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "fullName": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 180 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "dateLabel": { "type": "string", "maxLength": 40 },
+        "timeSlot": { "type": "string", "maxLength": 24 },
+        "consultationType": { "type": "string", "enum": ["virtual", "in-salon"] },
+        "notes": { "type": "string", "maxLength": 500 },
+        "status": { "type": "string", "enum": ["confirmed", "rescheduled", "completed", "cancelled"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "appointmentId",
+        "ownerId",
+        "fullName",
+        "email",
+        "phone",
+        "dateLabel",
+        "timeSlot",
+        "consultationType",
+        "notes",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AtelierOrder": {
+      "title": "AtelierOrder",
+      "description": "Concierge jewelry or loose stone reservation order header.",
+      "type": "object",
+      "properties": {
+        "orderId": { "type": "string", "maxLength": 128 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "itemCount": { "type": "integer" },
+        "subtotalUsd": { "type": "number" },
+        "currency": { "type": "string", "enum": ["USD", "EUR", "GBP", "CAD"] },
+        "shippingNote": { "type": "string", "maxLength": 300 },
+        "status": { "type": "string", "enum": ["reserved", "concierge_review", "dispatched", "completed", "cancelled"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderId", "ownerId", "itemCount", "subtotalUsd", "currency", "shippingNote", "status", "createdAt", "updatedAt"]
+    },
+    "OrderItem": {
+      "title": "OrderItem",
+      "description": "Individual reserved gemstone or bespoke piece inside an AtelierOrder.",
+      "type": "object",
+      "properties": {
+        "itemId": { "type": "string", "maxLength": 128 },
+        "orderId": { "type": "string", "maxLength": 128 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "sku": { "type": "string", "maxLength": 64 },
+        "title": { "type": "string", "maxLength": 180 },
+        "setting": { "type": "string", "maxLength": 180 },
+        "priceUsd": { "type": "number" },
+        "qty": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["itemId", "orderId", "ownerId", "sku", "title", "setting", "priceUsd", "qty", "createdAt"]
+    },
+    "SourcingRequest": {
+      "title": "SourcingRequest",
+      "description": "Private mine-direct or vault sourcing brief submitted by an authenticated client.",
+      "type": "object",
+      "properties": {
+        "requestId": { "type": "string", "maxLength": 128 },
+        "ownerId": { "type": "string", "maxLength": 128 },
+        "desireSummary": { "type": "string", "maxLength": 300 },
+        "email": { "type": "string", "format": "email", "maxLength": 180 },
+        "budgetTier": { "type": "string", "maxLength": 64 },
+        "status": { "type": "string", "enum": ["submitted", "sourcing", "fulfilled", "closed"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["requestId", "ownerId", "desireSummary", "email", "budgetTier", "status", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminDoc" },
+      "description": "Admin directory mapped by UID."
+    },
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private client profile records."
+    },
+    "/users/{userId}/savedDesigns/{designId}": {
+      "schema": { "$ref": "#/entities/SavedDesign" },
+      "description": "Saved custom ring and pendant configurations per user."
+    },
+    "/users/{userId}/wishlist/{sku}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "Saved loose gemstone shortlist per user."
+    },
+    "/appointments/{appointmentId}": {
+      "schema": { "$ref": "#/entities/AppointmentBooking" },
+      "description": "Scheduled 1-on-1 gemologist consultations."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/AtelierOrder" },
+      "description": "Client reservation orders."
+    },
+    "/orders/{orderId}/items/{itemId}": {
+      "schema": { "$ref": "#/entities/OrderItem" },
+      "description": "Line items under a client reservation order."
+    },
+    "/sourcingRequests/{requestId}": {
+      "schema": { "$ref": "#/entities/SourcingRequest" },
+      "description": "Private vault sourcing requests."
+    }
+  }
+}

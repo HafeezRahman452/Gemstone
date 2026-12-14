@@ -2,144 +2,204 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { Check } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Gem, MapPin, Phone, ShieldCheck } from 'lucide-react';
+import { useStore } from './StoreContext';
 
 export function Footer() {
+  const { submitSourcingRequest, openJournal } = useStore();
+  const [desire, setDesire] = useState('');
   const [email, setEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
 
-  const handleSubscribe = (e: React.FormEvent) => {
+  async function handleSourcingSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!email.trim()) return;
-    setSubscribed(true);
-    setEmail('');
-  };
+    if (!desire.trim() || !email.trim()) return;
+    setSubmitting(true);
+    try {
+      const ok = await submitSourcingRequest(desire, email, 'Bespoke Concierge');
+      if (ok) {
+        setSubmitted(true);
+        setDesire('');
+        setEmail('');
+      }
+    } finally {
+      setSubmitting(false);
+    }
+  }
 
   return (
-    <footer id="footer" className="bg-light-primary text-light-on-primary pt-section pb-gutter-xl px-page-margin">
-      <div className="max-w-7xl mx-auto">
-        {/* Newsletter Row */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-section border-b border-light-primary-container items-center">
-          <div className="lg:col-span-6 flex flex-col gap-gutter-xs">
-            <span className="font-body text-label-sm text-light-inverse-primary uppercase tracking-widest">
-              The Zambial Letter
-            </span>
-            <h2 className="font-display text-headline-md text-light-on-primary">
-              Private Viewings &amp; Newly Certified Stones
-            </h2>
-            <p className="font-body text-body-md text-light-inverse-on-surface">
-              Sent only when an extraordinary parcel arrives from the laboratory.
+    <footer
+      id="vault-sourcing"
+      className="bg-dark-surface-container-lowest text-dark-on-surface border-t border-dark-outline-variant"
+    >
+      <div className="max-w-[1320px] mx-auto px-6 lg:px-8 py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-14 border-b border-dark-outline-variant">
+          {/* Brand & Salon */}
+          <div className="lg:col-span-4 space-y-5">
+            <div className="inline-flex items-center gap-2.5">
+              <Gem className="w-5 h-5 text-dark-secondary" />
+              <span className="font-display text-2xl tracking-[0.16em] uppercase">Zambial</span>
+            </div>
+            <p className="text-sm text-dark-on-surface-variant leading-relaxed max-w-sm">
+              Mine-direct certified Zambian emeralds, unheated Ceylon sapphires, and Mozambique rubies crafted to bespoke proportions in New York.
             </p>
+            <div className="space-y-2 text-xs text-dark-on-surface-variant">
+              <p className="flex items-center gap-2">
+                <MapPin className="w-4 h-4 text-dark-secondary shrink-0" />
+                Fifth Avenue Private Salon · Suite 1402, New York
+              </p>
+              <p className="flex items-center gap-2">
+                <Phone className="w-4 h-4 text-dark-secondary shrink-0" />
+                +1 (212) 555-0194 · Private Concierge Desk
+              </p>
+              <p className="flex items-center gap-2">
+                <ShieldCheck className="w-4 h-4 text-dark-secondary shrink-0" />
+                Dual GIA & AGL Origin Verification Guaranteed
+              </p>
+            </div>
           </div>
 
-          <form onSubmit={handleSubscribe} className="lg:col-span-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
-            {subscribed ? (
-              <div className="w-full px-gutter-md py-gutter-md bg-light-primary-container border border-light-inverse-primary/30 rounded-sm flex items-center gap-gutter-sm text-light-on-primary">
-                <Check className="w-5 h-5 text-light-inverse-primary shrink-0" />
-                <span className="font-body text-body-md">
-                  Welcome to The Zambial Letter. You will receive private parcel invitations first.
-                </span>
+          {/* Navigation Columns */}
+          <div className="lg:col-span-4 grid grid-cols-2 gap-8">
+            <div>
+              <h3 className="text-[11px] font-mono uppercase tracking-[0.16em] text-dark-secondary mb-4">
+                Loose Vault
+              </h3>
+              <ul className="space-y-2.5 text-sm text-dark-on-surface-variant">
+                <li>
+                  <Link href="/emerald/basic-search" className="hover:text-dark-on-surface transition-colors">
+                    Zambian Emeralds
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/alexandrite/basic-search" className="hover:text-dark-on-surface transition-colors">
+                    Color-Change Alexandrite
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/hessonite-garnet/basic-search" className="hover:text-dark-on-surface transition-colors">
+                    Hessonite &amp; Tsavorite
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/ruby/basic-search" className="hover:text-dark-on-surface transition-colors">
+                    Unheated Rubies &amp; Spinel
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/sapphire/basic-search" className="hover:text-dark-on-surface transition-colors">
+                    Ceylon Sapphires
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-[11px] font-mono uppercase tracking-[0.16em] text-dark-secondary mb-4">
+                Atelier Services
+              </h3>
+              <ul className="space-y-2.5 text-sm text-dark-on-surface-variant">
+                <li>
+                  <Link href="/jewelry" className="hover:text-dark-on-surface transition-colors">
+                    Preset Fine Jewelry
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/builder" className="hover:text-dark-on-surface transition-colors">
+                    Make Your Own Ring
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/appointments" className="hover:text-dark-on-surface transition-colors">
+                    Book Private Viewing
+                  </Link>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => openJournal(0)}
+                    className="hover:text-dark-on-surface transition-colors text-left"
+                  >
+                    Origin & Oil Guides
+                  </button>
+                </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => openJournal(1)}
+                    className="hover:text-dark-on-surface transition-colors text-left"
+                  >
+                    GIA & AGL Standards
+                  </button>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Private Sourcing Dispatch */}
+          <div className="lg:col-span-4 bg-dark-surface-container-low border border-dark-outline-variant p-6">
+            <h3 className="font-display text-xl text-dark-on-surface mb-1">
+              Private Mine Sourcing Request
+            </h3>
+            <p className="text-xs text-dark-on-surface-variant mb-4 leading-relaxed">
+              Looking for an exact carat weight or unheated origin? Dispatch a private brief directly to our New York lapidary desk.
+            </p>
+            {submitted ? (
+              <div className="p-4 bg-dark-surface-container border border-dark-outline-variant text-xs text-dark-on-surface flex items-start gap-2.5">
+                <CheckCircle2 className="w-4 h-4 text-dark-secondary shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-semibold mb-1">Brief Recorded in Vault</p>
+                  <p className="text-dark-on-surface-variant">
+                    A Senior GIA Gemologist will email matched uncut/cut parcels within 24 hours.
+                  </p>
+                </div>
               </div>
             ) : (
-              <>
+              <form onSubmit={handleSourcingSubmit} className="space-y-3">
+                <input
+                  type="text"
+                  required
+                  maxLength={300}
+                  value={desire}
+                  onChange={(e) => setDesire(e.target.value)}
+                  placeholder="e.g., 3.5 ct Unheated Zambian Emerald, Octagon"
+                  className="w-full px-3 py-2.5 bg-dark-surface border border-dark-outline-variant text-xs text-dark-on-surface placeholder:text-dark-on-surface-variant/60 focus:outline-none focus:border-dark-secondary"
+                />
                 <input
                   type="email"
                   required
+                  maxLength={180}
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="Enter your email address"
-                  aria-label="Email address"
-                  className="flex-1 px-gutter-md py-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-secondary focus:outline-none"
+                  placeholder="Collector email address"
+                  className="w-full px-3 py-2.5 bg-dark-surface border border-dark-outline-variant text-xs text-dark-on-surface placeholder:text-dark-on-surface-variant/60 focus:outline-none focus:border-dark-secondary"
                 />
                 <button
                   type="submit"
-                  className="px-gutter-xl py-gutter-md bg-light-secondary text-light-on-secondary rounded-sm uppercase tracking-wider hover:bg-light-on-primary hover:text-light-primary transition-colors duration-state-change"
+                  disabled={submitting}
+                  className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-dark-secondary text-dark-on-secondary text-xs font-semibold tracking-[0.12em] uppercase hover:opacity-90 transition-opacity disabled:opacity-50"
                 >
-                  <span className="font-body text-label-lg">Join Letter</span>
+                  {submitting ? 'Dispatching Brief...' : 'Dispatch Sourcing Brief'}
+                  <ArrowRight className="w-3.5 h-3.5" />
                 </button>
-              </>
+              </form>
             )}
-          </form>
-        </div>
-
-        {/* Footer Links */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-gutter-xl py-section border-b border-light-primary-container">
-          <div className="flex flex-col gap-gutter-sm">
-            <span className="font-body text-label-md text-light-inverse-primary uppercase tracking-wider mb-gutter-xs">
-              Shop Gemstones
-            </span>
-            <Link href="/catalog?type=Sapphire" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Natural Sapphires
-            </Link>
-            <Link href="/catalog?type=Emerald" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Colombian &amp; Zambian Emeralds
-            </Link>
-            <Link href="/catalog?type=Ruby" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Unheated Rubies
-            </Link>
-            <Link href="/catalog?type=Paraiba" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Paraiba Tourmalines
-            </Link>
-          </div>
-
-          <div className="flex flex-col gap-gutter-sm">
-            <span className="font-body text-label-md text-light-inverse-primary uppercase tracking-wider mb-gutter-xs">
-              Bespoke Services
-            </span>
-            <Link href="/#bespoke" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Begin a Commission
-            </Link>
-            <Link href="/catalog?type=Diamond" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Engagement Rings
-            </Link>
-            <Link href="/appointments" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Private Stone Sourcing
-            </Link>
-            <Link href="/appointments" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Lifetime Warranty
-            </Link>
-          </div>
-
-          <div className="flex flex-col gap-gutter-sm">
-            <span className="font-body text-label-md text-light-inverse-primary uppercase tracking-wider mb-gutter-xs">
-              Education
-            </span>
-            <Link href="/#journal" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Gemstone Buying Guides
-            </Link>
-            <Link href="/catalog?cert=GIA" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              GIA &amp; IGI Certification
-            </Link>
-            <Link href="/#birthstones" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Birthstone Index
-            </Link>
-            <Link href="/catalog" className="font-body text-body-md text-light-on-primary hover:text-light-inverse-primary">
-              Carat &amp; Size Guide
-            </Link>
-          </div>
-
-          <div className="flex flex-col gap-gutter-sm">
-            <span className="font-body text-label-md text-light-inverse-primary uppercase tracking-wider mb-gutter-xs">
-              Concierge
-            </span>
-            <span className="font-body text-body-md text-light-on-primary tabular-nums">+1 (212) 575-1672</span>
-            <span className="font-body text-body-md text-light-inverse-on-surface">Mon–Sat, 9:00 AM – 6:00 PM EST</span>
-            <span className="font-body text-body-md text-light-inverse-on-surface">50 W 47th St, New York, NY</span>
-            <Link href="/appointments" className="font-body text-label-md text-light-inverse-primary underline underline-offset-4 mt-1">
-              Book Virtual Salon →
-            </Link>
           </div>
         </div>
 
-        {/* Legal Row */}
-        <div className="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-lg">
-          <span className="font-body text-label-sm text-light-inverse-on-surface">
-            © 2026 Zambial Emeralds Atelier. Certified Natural Gemstones &amp; Bespoke Jewelry.
-          </span>
-          <div className="flex items-center gap-gutter-lg font-body text-label-sm text-light-inverse-on-surface">
-            <Link href="/appointments" className="hover:text-light-on-primary">Privacy Policy</Link>
-            <Link href="/appointments" className="hover:text-light-on-primary">Shipping &amp; Returns</Link>
-            <Link href="/catalog" className="hover:text-light-on-primary">Gemological Guarantee</Link>
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-dark-on-surface-variant">
+          <p>© {new Date().getFullYear()} Zambial Emeralds Haute Joaillerie. All certified inventory verified.</p>
+          <div className="flex items-center gap-5">
+            <Link href="/catalog" className="hover:text-dark-on-surface">
+              Certified Inventory
+            </Link>
+            <Link href="/builder" className="hover:text-dark-on-surface">
+              Ring Studio
+            </Link>
+            <Link href="/appointments" className="hover:text-dark-on-surface">
+              Salon Concierge
+            </Link>
           </div>
         </div>
       </div>

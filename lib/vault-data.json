@@ -1,806 +1,158 @@
 {
-  "gemVaultData": {
-    "Emerald": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.85 ct",
-        "title": "Kafue Solitaire Emerald Ring",
-        "desc": "Tapered baguette diamond shoulders framing a vivid step-cut emerald.",
-        "price": "$6,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBG8a-GPdWtwLLzfA99ASLYnPKxiFqkDBiq4oO-yMwDjH3HT0isQlwq4vtkvtzJL-A7ItYSX-203NbLAIgP35nZ97ieomo_WY1bsfbpgsaW7IM42ubhbNjUZ8oF0CSLlbryNBrQTStYXUP3f5bPNrMMHNWKgGCyelSRiHMm8r26yqqDZzlLhW2H6jhI-oOV7v1vUOU7IQQ_PnlNWPCDAUIG3a2m-9N8XApRhUqOBZPF3O0aItKaPfsrBvHVNDXc",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.40 cttw",
-        "title": "Lusaka Step-Cut Studs",
-        "desc": "Calibrated matched pair of Zambian emeralds in four-prong settings.",
-        "price": "$5,240"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.10 ct",
-        "title": "Zambezi Emerald Pendant",
-        "desc": "Warm 18K gold gallery cradling a luminous step-cut green emerald.",
-        "price": "$7,490"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.40 ct",
-        "title": "Muzo Royal Halo Ring",
-        "desc": "Vivid Colombian green emerald framed by micro-pavé natural diamonds.",
-        "price": "$9,150"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 3.10 ct",
-        "title": "Chobe Three-Stone Emerald",
-        "desc": "Octagonal Zambian emerald flanked by matched trapezoid white diamonds.",
-        "price": "$11,200"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.95 ct",
-        "title": "Luangwa Cathedral Emerald",
-        "desc": "Hand-forged cathedral basket showcasing an unheated green beryl.",
-        "price": "$8,340"
-      }
-    ],
-    "Ruby": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDhnWq1b0w3XXm1vfm--CGbhE3CBn2fs8OqyZPApzov6dy4PxSv2ZL1v3qrEgp6pdO1Ubtry4tcSK8tvgMYYXwo0gJeTJEXMHQDeo3OMxJaM31LmYummz0usfAE-GdoIAGvIMDP54mfv8FPIZSSO5K2OvAnFzcJi1MzRCBmUwvmJbmqIn7Go51DWfRnyjuBcEWuZ62G4qf2fcT74fsbYMm1nqFgqF4VmN3ag9x4k2vYeB95CvaYjkKawew",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.95 ct",
-        "title": "Mogok Pigeon Blood Ring",
-        "desc": "Unheated crimson cushion ruby framed by micro-pavé French-cut diamonds.",
-        "price": "$11,400"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.65 cttw",
-        "title": "Burmese Halo Drop Earrings",
-        "desc": "Matched vivid red rubies encircled by scalloped natural diamond halos.",
-        "price": "$8,250"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.30 ct",
-        "title": "Royal Mandalay Three-Stone",
-        "desc": "Velvety oval ruby flanked by matched half-moon white diamonds.",
-        "price": "$12,900"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.75 ct",
-        "title": "Montepuez Cushion Solitaire",
-        "desc": "Glowing Mozambique ruby set in sculpted platinum compass prongs.",
-        "price": "$9,400"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.05 ct",
-        "title": "Crimson Oval Pendant",
-        "desc": "Fine unheated red corundum suspended from a delicate diamond bail.",
-        "price": "$7,950"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.50 cttw",
-        "title": "Atelier Ruby Studs",
-        "desc": "Matched round brilliant rubies in low-profile gallery baskets.",
-        "price": "$6,480"
-      }
-    ],
-    "Sapphire": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrC0l3bEXyiJKaxXs1UOIEbJUUByX-KVnm7-hNg-adDemUPnisKyhI4Ll-oi3QUbXK3nMnPO1fa3XNdXtHskFPxTEd_35yTd-4YMIjPwWBY0fV0QldZ5jt-LUPbb8ZSzdoUDwjKd0hg2MqCh-AqqgbWu0wUuW6ihhhTAqfN0VWlL9krHixFcsE-nNHc6plzb7EP0tTi-nTTMp22z0Tor8meE8QjctJVRrNyGHafl1vNhlN1joCkgFnD1WRVK",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 2.45 ct",
-        "title": "Ceylon Royal Blue Solitaire",
-        "desc": "Velvety royal blue oval corundum set in sculpted platinum compass prongs.",
-        "price": "$4,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.10 ct",
-        "title": "Kashmir Hue Three-Stone",
-        "desc": "Cornflower blue sapphire balanced by tapered baguette diamond sides.",
-        "price": "$7,600"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.80 cttw",
-        "title": "Ratnapura Sapphire Studs",
-        "desc": "Matched unheated blue sapphires in low-profile gallery baskets.",
-        "price": "$4,320"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.60 ct",
-        "title": "Midnight Ceylon Halo Ring",
-        "desc": "Deep velvety blue cushion sapphire encircled by scalloped diamond melee.",
-        "price": "$6,950"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.90 ct",
-        "title": "Kandy Step-Cut Pendant",
-        "desc": "Architectural emerald-cut blue sapphire on a fine platinum chain.",
-        "price": "$5,400"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.25 ct",
-        "title": "Cornflower Cathedral Ring",
-        "desc": "Hand-engraved platinum gallery holding a vivid unheated sapphire.",
-        "price": "$6,180"
-      }
-    ],
-    "Paraiba": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBPwVkIgCbCs_V5TAbn1LaUyjgpAkeq8t2W3CAeWz_IBTUML9DqUjJzRuEr3DffrsAzMFI8v8aCodLVzvkQIGsQ-i0B7VYGGPi2B5pD8tD8q8aprtFUMo_mGZoxu6SbmH2lj8NHYfJZMtIVfhoo9sWr-Z8LfdEQez5WRnQlcA4aVQ97Y_-5nFsc4x9O1dKswcLs6QmLRdogEqdIAXnw35fxuH-88zUfo6B3oZswlbCZUltM7H4m0qvZUZ04",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.86 ct",
-        "title": "Electric Paraiba Pear Drop",
-        "desc": "Rare copper-bearing pear tourmaline suspended from a diamond bail.",
-        "price": "$14,600"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 1.45 ct",
-        "title": "Batalha Neon Cushion Ring",
-        "desc": "Vivid lagoon-blue Paraiba tourmaline set in a split-shank diamond gallery.",
-        "price": "$11,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.05 ct",
-        "title": "Mozambique Oval Halo",
-        "desc": "Glowing swimming-pool blue tourmaline framed by fine pavé melee.",
-        "price": "$13,200"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.60 cttw",
-        "title": "Lagoon Pear Drop Earrings",
-        "desc": "Matched electric-blue Paraiba pears with articulated diamond links.",
-        "price": "$15,400"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 1.35 ct",
-        "title": "Neon Teal Solitaire Ring",
-        "desc": "Clean neon-blue oval tourmaline in a minimalist four-prong basket.",
-        "price": "$10,900"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.20 ct",
-        "title": "Brazilian Copper Pendant",
-        "desc": "Luminous copper-bearing tourmaline framed by tapered diamond baguettes.",
-        "price": "$16,200"
-      }
-    ],
-    "Tanzanite": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrA07-WNgPziSr3-A6hEX3akHw8kLtqCgs46qVEYbYA1aV5gyWJcBY2JQ-rlznOp7vTyUATpGVAnNgSi14Aj6Fao6mBZJO3Haypa1lGb2QXJYoT3pOsJs0oirYVImBI3R_aT4Bl6Qrs08CHotqyQf3NlZpsebaJiGdKkXnHIZGkGSty-ntQwKdBFw6sSdPTosGRFEEpyiUBSAEBXjvLNaZh0a-Lro0V3-4mJB725Ym6q_NJh4GRv51xK863fNYj842U",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 3.40 ct",
-        "title": "Merelani Step-Cut Ring",
-        "desc": "Pleochroic violet-blue tanzanite set in architectural platinum bezels.",
-        "price": "$6,120"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.90 ct",
-        "title": "Kilimanjaro Cushion Pendant",
-        "desc": "Deep indigo-violet cushion tanzanite suspended on a fine diamond chain.",
-        "price": "$5,480"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 3.10 cttw",
-        "title": "Arusha Emerald-Cut Drops",
-        "desc": "Matched step-cut tanzanite drops with articulated diamond links.",
-        "price": "$6,750"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 4.12 ct",
-        "title": "Radiant Violet Solitaire",
-        "desc": "Vivid trichroic tanzanite with crushed-ice brilliance and diamond shoulders.",
-        "price": "$7,280"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.65 ct",
-        "title": "Serengeti Oval Halo Ring",
-        "desc": "Saturated royal-violet oval tanzanite encircled by micro-pavé diamonds.",
-        "price": "$5,890"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.20 cttw",
-        "title": "Merelani Cushion Studs",
-        "desc": "Matched velvety indigo-blue cushions in four-claw platinum settings.",
-        "price": "$4,650"
-      }
-    ],
-    "Aquamarine": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 3.20 ct",
-        "title": "Santa Maria Emerald-Cut Ring",
-        "desc": "Crisp sea-blue Brazilian aquamarine with tapered diamond shoulders.",
-        "price": "$4,250"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBPwVkIgCbCs_V5TAbn1LaUyjgpAkeq8t2W3CAeWz_IBTUML9DqUjJzRuEr3DffrsAzMFI8v8aCodLVzvkQIGsQ-i0B7VYGGPi2B5pD8tD8q8aprtFUMo_mGZoxu6SbmH2lj8NHYfJZMtIVfhoo9sWr-Z8LfdEQez5WRnQlcA4aVQ97Y_-5nFsc4x9O1dKswcLs6QmLRdogEqdIAXnw35fxuH-88zUfo6B3oZswlbCZUltM7H4m0qvZUZ04",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 2.60 ct",
-        "title": "Minas Gerais Pear Pendant",
-        "desc": "Luminous ice-blue pear aquamarine in a delicate four-prong basket.",
-        "price": "$3,680"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.80 cttw",
-        "title": "Marambaia Cushion Studs",
-        "desc": "Bright pastel-blue cushion aquamarines in minimalist platinum settings.",
-        "price": "$3,490"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 3.80 ct",
-        "title": "Oceanic Asscher Solitaire",
-        "desc": "Deep sea-blue step-cut aquamarine in an architectural platinum bezel.",
-        "price": "$4,890"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.40 ct",
-        "title": "Rio Oval Three-Stone",
-        "desc": "Bright sky-blue oval aquamarine flanked by pear-cut white diamonds.",
-        "price": "$3,950"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 4.10 ct",
-        "title": "Santa Maria Cocktail Ring",
-        "desc": "Statement rectangular step-cut aquamarine with diamond gallery.",
-        "price": "$5,420"
-      }
-    ],
-    "Padparadscha": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrA-Yfo0U4qsACL0y1r3YrLJ0Mn2J2JJoG2l-6pN62VjrQ1paanxWozskYg_B46DToljLWX5EKCPYQsY4XwqAFAdpQhxTqXw8F8HnGrTDssjl21TzOpubiUM9nHcXgqKgua04msBKNTlMQMA7WBXBSAr9nWq5mBy5JliAYtkmXVKXisrsuCElnSIrwAadv13RvYFciaCQv-399KAnfTqbmSIROHQNMqWq_baHyzwYxKz2rhJB8U80vTrICRkjMmm7FA",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Rose Gold · 1.64 ct",
-        "title": "Lotus Padparadscha Oval Ring",
-        "desc": "Unheated Sri Lankan sunrise-hue oval sapphire with pear side stones.",
-        "price": "$9,200"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.90 ct",
-        "title": "Sabaragamuwa Cushion Solitaire",
-        "desc": "Delicate pink-orange sapphire cradled in hand-forged rose gold prongs.",
-        "price": "$10,450"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 1.40 ct",
-        "title": "Dawn Lotus Halo Pendant",
-        "desc": "Rare pastel salmon-pink sapphire framed by warm white diamonds.",
-        "price": "$7,800"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 2.15 ct",
-        "title": "Ratnapura Sunset Ring",
-        "desc": "Luminous peach-pink cushion sapphire with tapered diamond baguettes.",
-        "price": "$11,600"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.50 cttw",
-        "title": "Lotus Blossom Studs",
-        "desc": "Matched unheated padparadscha ovals in rose gold four-prong baskets.",
-        "price": "$8,450"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 1.80 ct",
-        "title": "Ceylon Sunrise Pendant",
-        "desc": "Delicate pink-orange corundum suspended on a fine 18K gold chain.",
-        "price": "$8,900"
-      }
-    ],
-    "Peridot": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 3.50 ct",
-        "title": "Zabargad Cushion Peridot Ring",
-        "desc": "Olive-lime volcanic peridot set in brushed 18K yellow gold.",
-        "price": "$2,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBG8a-GPdWtwLLzfA99ASLYnPKxiFqkDBiq4oO-yMwDjH3HT0isQlwq4vtkvtzJL-A7ItYSX-203NbLAIgP35nZ97ieomo_WY1bsfbpgsaW7IM42ubhbNjUZ8oF0CSLlbryNBrQTStYXUP3f5bPNrMMHNWKgGCyelSRiHMm8r26yqqDZzlLhW2H6jhI-oOV7v1vUOU7IQQ_PnlNWPCDAUIG3a2m-9N8XApRhUqOBZPF3O0aItKaPfsrBvHVNDXc",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Yellow Gold · 2.90 cttw",
-        "title": "Sunlit Step-Cut Earrings",
-        "desc": "Matched bright chartreuse-green peridots in warm gold bezels.",
-        "price": "$2,420"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 4.10 ct",
-        "title": "Solstice Asscher Pendant",
-        "desc": "Crisp step-cut peridot suspended from a diamond-accented bail.",
-        "price": "$3,190"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 3.20 ct",
-        "title": "Red Sea Oval Solitaire",
-        "desc": "Velvety olive-green oval peridot in a sculpted yellow gold gallery.",
-        "price": "$2,650"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.75 cttw",
-        "title": "Chartreuse Halo Drops",
-        "desc": "Vivid lime-green cushion peridots encircled by warm white diamonds.",
-        "price": "$3,120"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 4.40 ct",
-        "title": "Imperial Peridot Cocktail",
-        "desc": "Bold emerald-cut peridot flanked by matched trillion white diamonds.",
-        "price": "$3,880"
-      }
-    ]
-  },
-  "shapeVaultData": {
-    "Round": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrC0l3bEXyiJKaxXs1UOIEbJUUByX-KVnm7-hNg-adDemUPnisKyhI4Ll-oi3QUbXK3nMnPO1fa3XNdXtHskFPxTEd_35yTd-4YMIjPwWBY0fV0QldZ5jt-LUPbb8ZSzdoUDwjKd0hg2MqCh-AqqgbWu0wUuW6ihhhTAqfN0VWlL9krHixFcsE-nNHc6plzb7EP0tTi-nTTMp22z0Tor8meE8QjctJVRrNyGHafl1vNhlN1joCkgFnD1WRVK",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Yellow Gold · 1.50 ct",
-        "title": "Cornflower Round Solitaire",
-        "desc": "Precision-faceted round sapphire with maximum brilliance and six-prong crown.",
-        "price": "$3,980"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 2.10 cttw",
-        "title": "Chobe Round Halo Studs",
-        "desc": "Vivid round gemstones encircled by scalloped natural diamond halos.",
-        "price": "$4,620"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDhnWq1b0w3XXm1vfm--CGbhE3CBn2fs8OqyZPApzov6dy4PxSv2ZL1v3qrEgp6pdO1Ubtry4tcSK8tvgMYYXwo0gJeTJEXMHQDeo3OMxJaM31LmYummz0usfAE-GdoIAGvIMDP54mfv8FPIZSSO5K2OvAnFzcJi1MzRCBmUwvmJbmqIn7Go51DWfRnyjuBcEWuZ62G4qf2fcT74fsbYMm1nqFgqF4VmN3ag9x4k2vYeB95CvaYjkKawew",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.75 ct",
-        "title": "Burma Hue Round Pendant",
-        "desc": "Classic round brilliant ruby suspended on an adjustable platinum chain.",
-        "price": "$7,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.85 ct",
-        "title": "Ceylon Round Three-Stone",
-        "desc": "Brilliant round blue sapphire flanked by matched round white diamonds.",
-        "price": "$5,120"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.00 cttw",
-        "title": "Solstice Round Drop Earrings",
-        "desc": "Articulated round aquamarines suspended from pavé diamond hoops.",
-        "price": "$3,840"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 1.65 ct",
-        "title": "Zambezi Round Emerald",
-        "desc": "Rare round brilliant Zambian emerald in a sculpted six-claw basket.",
-        "price": "$6,490"
-      }
-    ],
-    "Oval": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrC0l3bEXyiJKaxXs1UOIEbJUUByX-KVnm7-hNg-adDemUPnisKyhI4Ll-oi3QUbXK3nMnPO1fa3XNdXtHskFPxTEd_35yTd-4YMIjPwWBY0fV0QldZ5jt-LUPbb8ZSzdoUDwjKd0hg2MqCh-AqqgbWu0wUuW6ihhhTAqfN0VWlL9krHixFcsE-nNHc6plzb7EP0tTi-nTTMp22z0Tor8meE8QjctJVRrNyGHafl1vNhlN1joCkgFnD1WRVK",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 2.45 ct",
-        "title": "Ceylon Oval Sapphire Solitaire",
-        "desc": "Velvety royal blue oval corundum set in sculpted platinum compass prongs.",
-        "price": "$4,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrA-Yfo0U4qsACL0y1r3YrLJ0Mn2J2JJoG2l-6pN62VjrQ1paanxWozskYg_B46DToljLWX5EKCPYQsY4XwqAFAdpQhxTqXw8F8HnGrTDssjl21TzOpubiUM9nHcXgqKgua04msBKNTlMQMA7WBXBSAr9nWq5mBy5JliAYtkmXVKXisrsuCElnSIrwAadv13RvYFciaCQv-399KAnfTqbmSIROHQNMqWq_baHyzwYxKz2rhJB8U80vTrICRkjMmm7FA",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Rose Gold · 1.64 ct",
-        "title": "Lotus Padparadscha Oval Ring",
-        "desc": "Unheated Sri Lankan sunrise-hue oval sapphire with pear side stones.",
-        "price": "$7,200"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.20 ct",
-        "title": "Kariba Oval Three-Stone",
-        "desc": "Elongated oval center stone balanced by matched trapezoid diamonds.",
-        "price": "$6,400"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.05 ct",
-        "title": "Mozambique Oval Halo",
-        "desc": "Glowing swimming-pool blue tourmaline framed by fine pavé melee.",
-        "price": "$13,200"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.65 ct",
-        "title": "Serengeti Oval Tanzanite",
-        "desc": "Saturated royal-violet oval tanzanite encircled by micro-pavé diamonds.",
-        "price": "$5,890"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.50 cttw",
-        "title": "Ratnapura Oval Studs",
-        "desc": "Matched unheated padparadscha ovals in rose gold four-prong baskets.",
-        "price": "$8,450"
-      }
-    ],
-    "Cushion": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBG8a-GPdWtwLLzfA99ASLYnPKxiFqkDBiq4oO-yMwDjH3HT0isQlwq4vtkvtzJL-A7ItYSX-203NbLAIgP35nZ97ieomo_WY1bsfbpgsaW7IM42ubhbNjUZ8oF0CSLlbryNBrQTStYXUP3f5bPNrMMHNWKgGCyelSRiHMm8r26yqqDZzlLhW2H6jhI-oOV7v1vUOU7IQQ_PnlNWPCDAUIG3a2m-9N8XApRhUqOBZPF3O0aItKaPfsrBvHVNDXc",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Yellow Gold · 2.40 ct",
-        "title": "Zambezi Cushion Emerald Pendant",
-        "desc": "Warm 18K gold gallery cradling a luminous cushion-cut green emerald.",
-        "price": "$7,490"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDhnWq1b0w3XXm1vfm--CGbhE3CBn2fs8OqyZPApzov6dy4PxSv2ZL1v3qrEgp6pdO1Ubtry4tcSK8tvgMYYXwo0gJeTJEXMHQDeo3OMxJaM31LmYummz0usfAE-GdoIAGvIMDP54mfv8FPIZSSO5K2OvAnFzcJi1MzRCBmUwvmJbmqIn7Go51DWfRnyjuBcEWuZ62G4qf2fcT74fsbYMm1nqFgqF4VmN3ag9x4k2vYeB95CvaYjkKawew",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.95 ct",
-        "title": "Kasanka Cushion Halo Ring",
-        "desc": "Soft rounded cushion silhouette framed by micro-pavé French-cut diamonds.",
-        "price": "$8,920"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 2.75 ct",
-        "title": "Luangwa Antique Cushion Solitaire",
-        "desc": "Hand-forged cathedral basket showcasing an unheated cushion gemstone.",
-        "price": "$9,350"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 1.45 ct",
-        "title": "Batalha Neon Cushion Ring",
-        "desc": "Vivid lagoon-blue Paraiba tourmaline set in a split-shank diamond gallery.",
-        "price": "$11,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.20 cttw",
-        "title": "Merelani Cushion Studs",
-        "desc": "Matched velvety indigo-blue cushions in four-claw platinum settings.",
-        "price": "$4,650"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 3.50 ct",
-        "title": "Zabargad Cushion Peridot",
-        "desc": "Olive-lime volcanic peridot set in brushed 18K yellow gold.",
-        "price": "$2,850"
-      }
-    ],
-    "Emerald": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.85 ct",
-        "title": "Kafue Emerald-Cut Ring",
-        "desc": "Tapered baguette diamond shoulders framing a vivid step-cut emerald.",
-        "price": "$6,850"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrA07-WNgPziSr3-A6hEX3akHw8kLtqCgs46qVEYbYA1aV5gyWJcBY2JQ-rlznOp7vTyUATpGVAnNgSi14Aj6Fao6mBZJO3Haypa1lGb2QXJYoT3pOsJs0oirYVImBI3R_aT4Bl6Qrs08CHotqyQf3NlZpsebaJiGdKkXnHIZGkGSty-ntQwKdBFw6sSdPTosGRFEEpyiUBSAEBXjvLNaZh0a-Lro0V3-4mJB725Ym6q_NJh4GRv51xK863fNYj842U",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 3.40 ct",
-        "title": "Merelani Step-Cut Solitaire",
-        "desc": "Architectural step-cut tanzanite in a sleek platinum four-prong gallery.",
-        "price": "$6,120"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.10 ct",
-        "title": "Zambezi Step-Cut Pendant",
-        "desc": "Warm 18K gold gallery cradling a luminous step-cut green gemstone.",
-        "price": "$7,490"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 3.20 ct",
-        "title": "Santa Maria Emerald-Cut",
-        "desc": "Crisp sea-blue Brazilian aquamarine with tapered diamond shoulders.",
-        "price": "$4,250"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 3.10 cttw",
-        "title": "Arusha Emerald-Cut Drops",
-        "desc": "Matched step-cut tanzanite drops with articulated diamond links.",
-        "price": "$6,750"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.90 ct",
-        "title": "Kandy Step-Cut Pendant",
-        "desc": "Architectural emerald-cut blue sapphire on a fine platinum chain.",
-        "price": "$5,400"
-      }
-    ],
-    "Pear": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBPwVkIgCbCs_V5TAbn1LaUyjgpAkeq8t2W3CAeWz_IBTUML9DqUjJzRuEr3DffrsAzMFI8v8aCodLVzvkQIGsQ-i0B7VYGGPi2B5pD8tD8q8aprtFUMo_mGZoxu6SbmH2lj8NHYfJZMtIVfhoo9sWr-Z8LfdEQez5WRnQlcA4aVQ97Y_-5nFsc4x9O1dKswcLs6QmLRdogEqdIAXnw35fxuH-88zUfo6B3oZswlbCZUltM7H4m0qvZUZ04",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.86 ct",
-        "title": "Electric Paraiba Pear Drop",
-        "desc": "Rare copper-bearing pear tourmaline suspended from a diamond bail.",
-        "price": "$12,600"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 1.60 cttw",
-        "title": "Victoria Pear Drop Earrings",
-        "desc": "Articulated pear-cut gemstones with delicate milgrain diamond halos.",
-        "price": "$5,890"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBG8a-GPdWtwLLzfA99ASLYnPKxiFqkDBiq4oO-yMwDjH3HT0isQlwq4vtkvtzJL-A7ItYSX-203NbLAIgP35nZ97ieomo_WY1bsfbpgsaW7IM42ubhbNjUZ8oF0CSLlbryNBrQTStYXUP3f5bPNrMMHNWKgGCyelSRiHMm8r26yqqDZzlLhW2H6jhI-oOV7v1vUOU7IQQ_PnlNWPCDAUIG3a2m-9N8XApRhUqOBZPF3O0aItKaPfsrBvHVNDXc",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Yellow Gold · 2.05 ct",
-        "title": "Mosi-oa-Tunya Pear Ring",
-        "desc": "Asymmetric toi-et-moi composition pairing a pear emerald and diamond.",
-        "price": "$8,150"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.60 cttw",
-        "title": "Lagoon Pear Drop Earrings",
-        "desc": "Matched electric-blue Paraiba pears with articulated diamond links.",
-        "price": "$15,400"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.75 ct",
-        "title": "Burmese Pear Halo Pendant",
-        "desc": "Vivid crimson pear-cut ruby framed by scalloped natural diamond melee.",
-        "price": "$8,950"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.30 ct",
-        "title": "Minas Gerais Pear Solitaire",
-        "desc": "Luminous ice-blue pear aquamarine in a V-tip platinum basket.",
-        "price": "$3,980"
-      }
-    ],
-    "Marquise": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 1.75 ct",
-        "title": "East-West Marquise Ring",
-        "desc": "Elongated marquise-cut sapphire set horizontally in brushed gold.",
-        "price": "$5,650"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBPwVkIgCbCs_V5TAbn1LaUyjgpAkeq8t2W3CAeWz_IBTUML9DqUjJzRuEr3DffrsAzMFI8v8aCodLVzvkQIGsQ-i0B7VYGGPi2B5pD8tD8q8aprtFUMo_mGZoxu6SbmH2lj8NHYfJZMtIVfhoo9sWr-Z8LfdEQez5WRnQlcA4aVQ97Y_-5nFsc4x9O1dKswcLs6QmLRdogEqdIAXnw35fxuH-88zUfo6B3oZswlbCZUltM7H4m0qvZUZ04",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 1.55 ct",
-        "title": "Navette Lagoon Solitaire",
-        "desc": "Pointed marquise silhouette with V-tip protective platinum prongs.",
-        "price": "$9,800"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K Rose Gold · 1.90 cttw",
-        "title": "Marquise Vine Drop Earrings",
-        "desc": "Cascading marquise gemstones accented by round brilliant diamonds.",
-        "price": "$6,240"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 1.80 ct",
-        "title": "Zambian Navette Solitaire",
-        "desc": "Vivid green marquise emerald framed by tapered baguette diamonds.",
-        "price": "$7,450"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.10 ct",
-        "title": "Royal Marquise Halo Ring",
-        "desc": "Elongated royal-blue sapphire surrounded by fine pavé melee.",
-        "price": "$6,890"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCYn1E1l8LMlcEnGwTxOyTYiGoiD7jMNW8fwJEZx-l4BmzMk1CX-ehCcnahi_9ZprlxVgzzdSelEo-9dAHuMXUhnt2FZRIbTHo0V89TYp2p8-fFiTBnlnjc7-KX33YbYa8Dbt0kUI5Ql4pNcaSwquhsVUhFTv2dxiGiUJ8UQUpp3ZjHGykI3vYNXhStt5k9b8RWU46RjnhpNpoZZwhEdAwMC74xiRd48bk6lvONAitErGhXhkJ0hbNIMDmpLeQ",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 1.95 ct",
-        "title": "Solstice Marquise Pendant",
-        "desc": "Sleek vertical marquise peridot suspended on an 18K gold chain.",
-        "price": "$2,980"
-      }
-    ],
-    "Asscher": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrA07-WNgPziSr3-A6hEX3akHw8kLtqCgs46qVEYbYA1aV5gyWJcBY2JQ-rlznOp7vTyUATpGVAnNgSi14Aj6Fao6mBZJO3Haypa1lGb2QXJYoT3pOsJs0oirYVImBI3R_aT4Bl6Qrs08CHotqyQf3NlZpsebaJiGdKkXnHIZGkGSty-ntQwKdBFw6sSdPTosGRFEEpyiUBSAEBXjvLNaZh0a-Lro0V3-4mJB725Ym6q_NJh4GRv51xK863fNYj842U",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "Platinum 950 · 3.40 ct",
-        "title": "Merelani Asscher Ring",
-        "desc": "Concentric step-cut facets set in sleek architectural platinum bezels.",
-        "price": "$6,120"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.15 ct",
-        "title": "Kafue Asscher Solitaire",
-        "desc": "Deep royal step-cut emerald showcasing hall-of-mirrors symmetry.",
-        "price": "$9,680"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 1.90 cttw",
-        "title": "Atelier Asscher Studs",
-        "desc": "Matched square step-cut stones in low-profile gallery baskets.",
-        "price": "$4,950"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 4.10 ct",
-        "title": "Solstice Asscher Pendant",
-        "desc": "Crisp step-cut peridot suspended from a diamond-accented bail.",
-        "price": "$3,190"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBFxeHv5zE-rGSpVJwNPB8z1ZfTijlOOGkUj6mD8UZvcH4iUpp4xtedDewV7MVPf0wNKhuXveaE-vDK2hRPiU-NBV5H5xzD-TwfWUCSYWs7L1kS9H3l4nvEBDPbGtzDhT4uv6wkO41UvE6PlwsTIoanwVPe7p-fPoKKj8UMkpc_r03F17uQ7XuDllw064-ej2jEZXupszM3IC-cLu2xeSVpcAphCnessCOBR7EFpLNCopklmErfHNo7csc",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 3.80 ct",
-        "title": "Oceanic Asscher Solitaire",
-        "desc": "Deep sea-blue step-cut aquamarine in an architectural platinum bezel.",
-        "price": "$4,890"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrDzh1gduBi7O6qZ2ttqvWz-ptdnNPmlgZhb4dvp_VUHVAaRIDDlUf-L3KR24-kUptMrl26_Q2NYzwH_mcW3h4n-syuyBSMvpEgJr5eL6yjQLFkmGXqguChEKM9-bGJ9oWSUduSzdssD_kx8094LcpWt6GG5lLlVAHBOcaURrpRJDshGKsV8w40RVM5aTWA1a3OOw0xJnjWMXRKcyFWWlM0ztQzbzysjbSmWTxXv8VICdyzGDywTWJ0MFn77swo",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.25 ct",
-        "title": "Ceylon Asscher Three-Stone",
-        "desc": "Square step-cut blue sapphire flanked by matched Asscher diamonds.",
-        "price": "$7,650"
-      }
-    ],
-    "Radiant": [
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBmHLpHAq1LSyCQKaaHNAdYjFX5xUg_ZkUCkGdDSFocmKhXJnnJrLPGvkO2wZaUVQ8NiWtVOFx-K1QsZ99loN7gLtIAIOlGN0gpu0plK26JglOG8YxKAP7yl70gTWrSDakI1ovWDJknABY8M8EwZGKDFHoSbY8qXovgs9s4_X5PcRgLiR64vLvUKQqhFWEotxcpkZbKYBQzTZu90J7lkpJ_0Fh0QEueaExhSVBgU0oPjoPoBMJNtol-z_WE",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.35 ct",
-        "title": "Sovereign Radiant Cut Ring",
-        "desc": "Crushed-ice brilliance inside a cropped rectangular radiant outline.",
-        "price": "$8,450"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrA-Yfo0U4qsACL0y1r3YrLJ0Mn2J2JJoG2l-6pN62VjrQ1paanxWozskYg_B46DToljLWX5EKCPYQsY4XwqAFAdpQhxTqXw8F8HnGrTDssjl21TzOpubiUM9nHcXgqKgua04msBKNTlMQMA7WBXBSAr9nWq5mBy5JliAYtkmXVKXisrsuCElnSIrwAadv13RvYFciaCQv-399KAnfTqbmSIROHQNMqWq_baHyzwYxKz2rhJB8U80vTrICRkjMmm7FA",
-        "fit": "object-contain p-gutter-sm",
-        "meta": "18K Rose Gold · 1.85 ct",
-        "title": "Sunrise Radiant Solitaire",
-        "desc": "Fiery peach-pink sapphire with clipped corners and pavé gallery.",
-        "price": "$8,900"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrBZsdcrphCQhireMbkk6Km__lwmmI7nooXPSFPRKvq4muH61QRHqdy8Jp0eJslLnI9Ce49BNfduioqmwrHkzWEhkXhPZ13asct2HdLL0hbh-fOpcqMbNDN7C9NGJZHyTYZQH_mKhbqhhqZTGleLBdnqygrw-14YBflnPG7Kz6ES40750Jmsa-0hAUgFOXIe9fL0SynsDgKTsXBxc0ljbfGIE8sNfIiA-LJud8aqsdvB5127RhyHhj7rTr8r",
-        "fit": "object-cover",
-        "meta": "18K Yellow Gold · 2.60 ct",
-        "title": "Luminous Radiant Pendant",
-        "desc": "Bold rectangular radiant-cut emerald in a four-claw gold basket.",
-        "price": "$7,950"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrCllmgo0njPqeg0AXLHarD2VW_OqnEJ0NZnEAigcDXjbl8A1t7hz4zDZmxo3bcQ-C87c3YELtZrErtYduqwFOSGdsIhRpcmK5xx_qtCnJNE2E7z9nXQTbpy-sZHRPaVWagdfz3BAISZjtkslMrfz0Ioeark52uJWjHoDFbzA57qUlMZ0FIt56Iu9V4XpIht39K9T1pLTVK84pfDAdzuoNlTuasyq6pSwpQc_RTrmWnztLf4X73Z1kGtfAiTZyXiT0E",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 4.12 ct",
-        "title": "Merelani Radiant Ring",
-        "desc": "Vivid trichroic tanzanite with crushed-ice brilliance and diamond shoulders.",
-        "price": "$7,280"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrAZzYQgJnqN-F_tlWh9WBzm--fLZFAmn9AEDoV7TIQYs82C5cOvr5-TMYWRDCAI9iaAkKRCT32rszdTG_iCwbchteyOsmhqULN4WD7BHHB0x9apJb8TQzfDBFRn7HpHMKmvb3rdCvRtX0PTIYfsztuBLe_OP_M_pYnrKHeF72EdsUTLddFLnmEqilOoeFRhaIrrMM0j-l_a_K_Ox6c-tyGmZcunR0GUUrpGk5lIOPQSh7XUR0EzjipzZqFC",
-        "fit": "object-cover",
-        "meta": "18K White Gold · 2.20 cttw",
-        "title": "Radiant Halo Drop Earrings",
-        "desc": "Matched radiant-cut blue sapphires framed by micro-pavé diamonds.",
-        "price": "$6,420"
-      },
-      {
-        "img": "https://lh3.googleusercontent.com/aida/ALJJyrD2iwWgnFOlS7_XF9gTLre3v1sa0MQ6glFnd8TRxQ27dvv4eLeW7LRDqQgKyhlaB4t_yI-BUbhwCMpFFTM4pdCiaiyXt0-sP-mPSYfciG_LOUq2HVluj2H_ZB78hcV0zNy2x2hsbrNZFpB4pugcX8S_VQ4rMZLBN0oz2dbUIeifHnHsHIs9K_BcLv_M-C4I7I5bpSpIMXnij6uN2Xg3obISp2KeNo6tSro81QLGWRX5klE42s3p_MKrpjzj",
-        "fit": "object-cover",
-        "meta": "Platinum 950 · 2.50 ct",
-        "title": "Batalha Radiant Solitaire",
-        "desc": "Glowing Paraiba tourmaline with clipped corners in platinum prongs.",
-        "price": "$14,900"
-      }
-    ]
-  }
+  "gemTabs": [
+    {
+      "id": "Emerald",
+      "label": "Emerald",
+      "items": [
+        { "title": "2.48 ct Zambian Muzo-Green", "spec": "Emerald Cut · Kagem Mine · GIA", "priceUsd": 14800, "img": "/images/emerald_hero.jpg", "sku": "ZMB-EM-1042", "type": "Emerald" },
+        { "title": "3.12 ct Heritage Vivid Cushion", "spec": "Cushion Cut · Kagem Mine · AGL", "priceUsd": 19500, "img": "/images/emerald_cushion.jpg", "sku": "ZMB-EM-1088", "type": "Emerald" },
+        { "title": "2.95 ct Asscher Step Emerald", "spec": "Asscher Cut · Minor Oil · AGL", "priceUsd": 17200, "img": "/images/emerald_asscher_step.jpg", "sku": "ZMB-EM-1065", "type": "Emerald" }
+      ]
+    },
+    {
+      "id": "Sapphire",
+      "label": "Sapphire",
+      "items": [
+        { "title": "3.42 ct Ceylon Royal Blue Oval", "spec": "Oval Cut · Unheated · AGL", "priceUsd": 21400, "img": "/images/sapphire_royal.jpg", "sku": "ZMB-SP-3011", "type": "Sapphire" },
+        { "title": "2.84 ct Ceylon Step-Cut Sapphire", "spec": "Emerald Cut · Unheated · GIA", "priceUsd": 18600, "img": "/images/sapphire_emerald_cut.jpg", "sku": "ZMB-SP-3025", "type": "Sapphire" },
+        { "title": "Ceylon Sapphire Platinum Halo", "spec": "French-Cut Halo · Pt 950", "priceUsd": 24350, "img": "/images/sapphire_halo_ring.jpg", "sku": "ZMB-SP-3011", "type": "Sapphire" }
+      ]
+    },
+    {
+      "id": "Ruby",
+      "label": "Ruby",
+      "items": [
+        { "title": "2.15 ct Mozambique Pigeon Blood", "spec": "Oval Cut · Unheated · GIA", "priceUsd": 24800, "img": "/images/ruby_oval.jpg", "sku": "ZMB-RB-2041", "type": "Ruby" },
+        { "title": "1.78 ct Montepuez Crimson Cushion", "spec": "Cushion Cut · Unheated · AGL", "priceUsd": 16400, "img": "/images/ruby_cushion_unheated.jpg", "sku": "ZMB-RB-2048", "type": "Ruby" }
+      ]
+    },
+    {
+      "id": "Alexandrite",
+      "label": "Alexandrite",
+      "items": [
+        { "title": "1.85 ct Color-Change Oval Alexandrite", "spec": "Oval Cut · Hematita · GIA", "priceUsd": 26500, "img": "/images/alexandrite_oval.jpg", "sku": "ZMB-AX-9102", "type": "Alexandrite" }
+      ]
+    },
+    {
+      "id": "Spinel",
+      "label": "Spinel",
+      "items": [
+        { "title": "2.68 ct Mahenge Neon Pink Spinel", "spec": "Cushion Cut · Unheated · AGL", "priceUsd": 13900, "img": "/images/spinel_mahenge_pink.jpg", "sku": "ZMB-SN-9204", "type": "Spinel" }
+      ]
+    },
+    {
+      "id": "Tsavorite Garnet",
+      "label": "Tsavorite",
+      "items": [
+        { "title": "2.42 ct Vivid Trillion Tsavorite", "spec": "Trillion Cut · Merelani · GIA", "priceUsd": 9200, "img": "/images/tsavorite_garnet_trillion.jpg", "sku": "ZMB-TS-9308", "type": "Tsavorite Garnet" }
+      ]
+    },
+    {
+      "id": "Hessonite Garnet",
+      "label": "Hessonite Garnet",
+      "items": [
+        { "title": "4.10 ct Ceylon Cinnamon Oval", "spec": "Oval Cut · Unheated · GIA", "priceUsd": 3850, "img": "/images/hessonite_garnet_oval.jpg", "sku": "ZMB-HG-9011", "type": "Hessonite Garnet" }
+      ]
+    },
+    {
+      "id": "Morganite",
+      "label": "Morganite",
+      "items": [
+        { "title": "4.65 ct Peach-Blush Cushion", "spec": "Cushion Cut · Brazil · IGI", "priceUsd": 3450, "img": "/images/morganite_cushion.jpg", "sku": "ZMB-MG-9405", "type": "Morganite" }
+      ]
+    },
+    {
+      "id": "Paraiba",
+      "label": "Paraiba",
+      "items": [
+        { "title": "1.64 ct Copper-Bearing Neon Pear", "spec": "Pear Cut · Mozambique · GIA", "priceUsd": 17600, "img": "/images/paraiba_pear.jpg", "sku": "ZMB-PB-4012", "type": "Paraiba" }
+      ]
+    },
+    {
+      "id": "Padparadscha",
+      "label": "Padparadscha",
+      "items": [
+        { "title": "2.30 ct Sunrise Lotus Oval", "spec": "Oval Cut · Unheated · GIA", "priceUsd": 18200, "img": "/images/padparadscha_oval.jpg", "sku": "ZMB-PD-5011", "type": "Padparadscha" }
+      ]
+    },
+    {
+      "id": "Tanzanite",
+      "label": "Tanzanite",
+      "items": [
+        { "title": "5.40 ct AAA Violet-Blue Radiant", "spec": "Radiant Cut · Merelani · GIA", "priceUsd": 6800, "img": "/images/tanzanite_radiant.jpg", "sku": "ZMB-TZ-6011", "type": "Tanzanite" }
+      ]
+    },
+    {
+      "id": "Aquamarine",
+      "label": "Aquamarine",
+      "items": [
+        { "title": "6.25 ct Santa Maria Step-Cut", "spec": "Emerald Cut · Brazil · IGI", "priceUsd": 6200, "img": "/images/aquamarine_emerald.jpg", "sku": "ZMB-AQ-7011", "type": "Aquamarine" }
+      ]
+    },
+    {
+      "id": "Diamond",
+      "label": "Diamond",
+      "items": [
+        { "title": "2.54 ct Type IIa Oval Solitaire", "spec": "Oval · D Color · VVS1 · GIA", "priceUsd": 34900, "img": "/images/diamond_oval_solitaire.jpg", "sku": "ZMB-DM-8011", "type": "Diamond" },
+        { "title": "2.05 ct E-IF Emerald-Cut Ring", "spec": "Emerald Cut · Platinum 950 · GIA", "priceUsd": 29400, "img": "/images/diamond_emerald_cut_ring.jpg", "sku": "ZMB-DM-8019", "type": "Diamond" }
+      ]
+    }
+  ],
+  "shapeTabs": [
+    {
+      "id": "Oval",
+      "label": "Oval",
+      "items": [
+        { "title": "2.15 ct Mozambique Unheated Ruby", "spec": "Oval Mixed · Pigeon Blood · GIA", "priceUsd": 24800, "img": "/images/ruby_oval.jpg", "sku": "ZMB-RB-2041", "type": "Ruby" },
+        { "title": "1.85 ct Brazilian Alexandrite", "spec": "Oval Mixed · Color-Change · GIA", "priceUsd": 26500, "img": "/images/alexandrite_oval.jpg", "sku": "ZMB-AX-9102", "type": "Alexandrite" },
+        { "title": "4.10 ct Ceylon Hessonite Garnet", "spec": "Oval Cut · Unheated Cinnamon · GIA", "priceUsd": 3850, "img": "/images/hessonite_garnet_oval.jpg", "sku": "ZMB-HG-9011", "type": "Hessonite Garnet" }
+      ]
+    },
+    {
+      "id": "EmeraldCut",
+      "label": "Emerald Cut",
+      "items": [
+        { "title": "6.25 ct Santa Maria Aquamarine", "spec": "Emerald Step · Brazil · IGI", "priceUsd": 6200, "img": "/images/aquamarine_emerald.jpg", "sku": "ZMB-AQ-7011", "type": "Aquamarine" },
+        { "title": "2.84 ct Ceylon Sapphire Step-Cut", "spec": "Emerald Step · Unheated · GIA", "priceUsd": 18600, "img": "/images/sapphire_emerald_cut.jpg", "sku": "ZMB-SP-3025", "type": "Sapphire" },
+        { "title": "2.48 ct Zambian Muzo-Green", "spec": "Emerald Step · Kagem · GIA", "priceUsd": 14800, "img": "/images/emerald_hero.jpg", "sku": "ZMB-EM-1042", "type": "Emerald" }
+      ]
+    },
+    {
+      "id": "Cushion",
+      "label": "Cushion",
+      "items": [
+        { "title": "2.68 ct Mahenge Neon Spinel", "spec": "Cushion Cut · Unheated · AGL", "priceUsd": 13900, "img": "/images/spinel_mahenge_pink.jpg", "sku": "ZMB-SN-9204", "type": "Spinel" },
+        { "title": "4.65 ct Peach-Blush Morganite", "spec": "Cushion Cut · Brazil · IGI", "priceUsd": 3450, "img": "/images/morganite_cushion.jpg", "sku": "ZMB-MG-9405", "type": "Morganite" },
+        { "title": "1.78 ct Montepuez Crimson Ruby", "spec": "Cushion Cut · Unheated · AGL", "priceUsd": 16400, "img": "/images/ruby_cushion_unheated.jpg", "sku": "ZMB-RB-2048", "type": "Ruby" }
+      ]
+    },
+    {
+      "id": "Trillion",
+      "label": "Trillion",
+      "items": [
+        { "title": "2.42 ct Vivid Green Tsavorite", "spec": "Trillion Cut · Merelani · GIA", "priceUsd": 9200, "img": "/images/tsavorite_garnet_trillion.jpg", "sku": "ZMB-TS-9308", "type": "Tsavorite Garnet" }
+      ]
+    },
+    {
+      "id": "Pear",
+      "label": "Pear",
+      "items": [
+        { "title": "1.64 ct Copper-Bearing Paraiba", "spec": "Pear Cut · Neon Lagoon · GIA", "priceUsd": 17600, "img": "/images/paraiba_pear.jpg", "sku": "ZMB-PB-4012", "type": "Paraiba" }
+      ]
+    },
+    {
+      "id": "Radiant",
+      "label": "Radiant",
+      "items": [
+        { "title": "5.40 ct AAA Violet-Blue Tanzanite", "spec": "Radiant Cut · Merelani · GIA", "priceUsd": 6800, "img": "/images/tanzanite_radiant.jpg", "sku": "ZMB-TZ-6011", "type": "Tanzanite" }
+      ]
+    },
+    {
+      "id": "Asscher",
+      "label": "Asscher",
+      "items": [
+        { "title": "2.95 ct Asscher Zambian Emerald", "spec": "Asscher Step · Minor Oil · AGL", "priceUsd": 17200, "img": "/images/emerald_asscher_step.jpg", "sku": "ZMB-EM-1065", "type": "Emerald" }
+      ]
+    }
+  ]
 }

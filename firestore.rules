@@ -1,0 +1,392 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Primitive Helpers ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'hafeezrahman452@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // --- Entity Validation Blueprints ---
+    function isValidAdminDoc(data) {
+      return data.keys().hasAll(['uid', 'email', 'grantedAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'grantedAt']) &&
+        isValidId(data.uid) &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 180 &&
+        data.grantedAt is timestamp;
+    }
+
+    function isValidUserProfile(data, expectedUid) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'preferredCurrency', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'displayName', 'email', 'photoURL', 'preferredCurrency', 'createdAt', 'updatedAt']) &&
+        data.uid == expectedUid &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120 &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 180 &&
+        (!('photoURL' in data) || (data.photoURL is string && data.photoURL.size() <= 500)) &&
+        data.preferredCurrency in ['USD', 'EUR', 'GBP', 'CAD'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidSavedDesign(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'designId', 'ownerId', 'centerStoneSku', 'centerStoneTitle', 'carat',
+          'settingStyle', 'metalType', 'sideStones', 'ringSize', 'engraving',
+          'stonePriceUsd', 'settingPriceUsd', 'totalPriceUsd', 'status',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'designId', 'ownerId', 'centerStoneSku', 'centerStoneTitle', 'carat',
+          'settingStyle', 'metalType', 'sideStones', 'ringSize', 'engraving',
+          'stonePriceUsd', 'settingPriceUsd', 'totalPriceUsd', 'status',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.designId) &&
+        data.ownerId == expectedOwnerId &&
+        data.centerStoneSku is string && data.centerStoneSku.size() >= 2 && data.centerStoneSku.size() <= 64 &&
+        data.centerStoneTitle is string && data.centerStoneTitle.size() >= 2 && data.centerStoneTitle.size() <= 180 &&
+        (data.carat is int || data.carat is float) && data.carat > 0 && data.carat <= 100 &&
+        data.settingStyle in ['Solitaire', 'French-Cut Halo', 'Three-Stone', 'Cathedral Vintage', 'Bezel Modern'] &&
+        data.metalType in ['Platinum 950', '18K Yellow Gold', '18K Rose Gold', '18K White Gold'] &&
+        data.sideStones in ['None', 'Tapered Baguette Diamonds', 'French-Cut Pavé', 'Trillion Natural Diamonds'] &&
+        data.ringSize is string && data.ringSize.size() >= 1 && data.ringSize.size() <= 16 &&
+        data.engraving is string && data.engraving.size() <= 24 &&
+        (data.stonePriceUsd is int || data.stonePriceUsd is float) && data.stonePriceUsd > 0 && data.stonePriceUsd <= 5000000 &&
+        (data.settingPriceUsd is int || data.settingPriceUsd is float) && data.settingPriceUsd >= 0 && data.settingPriceUsd <= 500000 &&
+        (data.totalPriceUsd is int || data.totalPriceUsd is float) && data.totalPriceUsd > 0 && data.totalPriceUsd <= 5500000 &&
+        data.status in ['draft', 'commissioned', 'archived'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidWishlistItem(data, expectedOwnerId, expectedSku) {
+      return data.keys().hasAll([
+          'sku', 'ownerId', 'title', 'type', 'shape', 'carat', 'cert', 'priceUsd', 'img', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'sku', 'ownerId', 'title', 'type', 'shape', 'carat', 'cert', 'priceUsd', 'img', 'createdAt', 'updatedAt'
+        ]) &&
+        data.sku == expectedSku &&
+        data.ownerId == expectedOwnerId &&
+        data.title is string && data.title.size() >= 2 && data.title.size() <= 180 &&
+        data.type is string && data.type.size() >= 2 && data.type.size() <= 40 &&
+        data.shape is string && data.shape.size() >= 2 && data.shape.size() <= 40 &&
+        (data.carat is int || data.carat is float) && data.carat > 0 && data.carat <= 100 &&
+        data.cert in ['GIA', 'AGL', 'IGI'] &&
+        (data.priceUsd is int || data.priceUsd is float) && data.priceUsd > 0 && data.priceUsd <= 5000000 &&
+        data.img is string && data.img.size() <= 500 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidAppointment(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'appointmentId', 'ownerId', 'fullName', 'email', 'phone',
+          'dateLabel', 'timeSlot', 'consultationType', 'notes', 'status',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'appointmentId', 'ownerId', 'fullName', 'email', 'phone',
+          'dateLabel', 'timeSlot', 'consultationType', 'notes', 'status',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.appointmentId) &&
+        data.ownerId == expectedOwnerId &&
+        data.fullName is string && data.fullName.size() >= 1 && data.fullName.size() <= 120 &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 180 &&
+        data.phone is string && data.phone.size() >= 4 && data.phone.size() <= 40 &&
+        data.dateLabel is string && data.dateLabel.size() >= 3 && data.dateLabel.size() <= 40 &&
+        data.timeSlot is string && data.timeSlot.size() >= 3 && data.timeSlot.size() <= 24 &&
+        data.consultationType in ['virtual', 'in-salon'] &&
+        data.notes is string && data.notes.size() <= 500 &&
+        data.status in ['confirmed', 'rescheduled', 'completed', 'cancelled'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidOrder(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'orderId', 'ownerId', 'itemCount', 'subtotalUsd', 'currency',
+          'shippingNote', 'status', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'orderId', 'ownerId', 'itemCount', 'subtotalUsd', 'currency',
+          'shippingNote', 'status', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.orderId) &&
+        data.ownerId == expectedOwnerId &&
+        data.itemCount is int && data.itemCount >= 1 && data.itemCount <= 50 &&
+        (data.subtotalUsd is int || data.subtotalUsd is float) && data.subtotalUsd > 0 && data.subtotalUsd <= 10000000 &&
+        data.currency in ['USD', 'EUR', 'GBP', 'CAD'] &&
+        data.shippingNote is string && data.shippingNote.size() <= 300 &&
+        data.status in ['reserved', 'concierge_review', 'dispatched', 'completed', 'cancelled'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidOrderItem(data, expectedOrderId, expectedOwnerId) {
+      return data.keys().hasAll([
+          'itemId', 'orderId', 'ownerId', 'sku', 'title', 'setting', 'priceUsd', 'qty', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'itemId', 'orderId', 'ownerId', 'sku', 'title', 'setting', 'priceUsd', 'qty', 'createdAt'
+        ]) &&
+        isValidId(data.itemId) &&
+        data.orderId == expectedOrderId &&
+        data.ownerId == expectedOwnerId &&
+        data.sku is string && data.sku.size() >= 2 && data.sku.size() <= 64 &&
+        data.title is string && data.title.size() >= 2 && data.title.size() <= 180 &&
+        data.setting is string && data.setting.size() >= 2 && data.setting.size() <= 180 &&
+        (data.priceUsd is int || data.priceUsd is float) && data.priceUsd > 0 && data.priceUsd <= 5500000 &&
+        data.qty is int && data.qty >= 1 && data.qty <= 20 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSourcingRequest(data, expectedOwnerId) {
+      return data.keys().hasAll([
+          'requestId', 'ownerId', 'desireSummary', 'email', 'budgetTier', 'status', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'requestId', 'ownerId', 'desireSummary', 'email', 'budgetTier', 'status', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidId(data.requestId) &&
+        data.ownerId == expectedOwnerId &&
+        data.desireSummary is string && data.desireSummary.size() >= 3 && data.desireSummary.size() <= 300 &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 180 &&
+        data.budgetTier is string && data.budgetTier.size() >= 1 && data.budgetTier.size() <= 64 &&
+        data.status in ['submitted', 'sourcing', 'fulfilled', 'closed'] &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // --- Collection Rules ---
+
+    // 1. Admins Directory
+    match /admins/{adminId} {
+      allow get: if isSignedIn() && isValidId(adminId) && (isOwner(adminId) || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidId(adminId) && isValidAdminDoc(incoming()) && incoming().uid == adminId;
+      allow delete: if isAdmin() && isValidId(adminId);
+    }
+
+    // 2. Private Client Profiles & Master-Gated Subcollections
+    match /users/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isVerifiedUser() &&
+        isValidId(userId) &&
+        isOwner(userId) &&
+        isValidUserProfile(incoming(), request.auth.uid) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() &&
+        isValidId(userId) &&
+        (isOwner(userId) || isAdmin()) &&
+        isValidUserProfile(incoming(), existing().uid) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'photoURL', 'preferredCurrency', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(userId);
+
+      // Bespoke Saved Designs Subcollection
+      match /savedDesigns/{designId} {
+        allow get: if isValidId(userId) && isValidId(designId) && (isOwner(userId) || isAdmin());
+        allow list: if isValidId(userId) && (isOwner(userId) || isAdmin());
+        allow create: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(designId) &&
+          isOwner(userId) &&
+          isValidSavedDesign(incoming(), request.auth.uid) &&
+          incoming().designId == designId &&
+          incoming().status == 'draft' &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          existsAfter(/databases/$(database)/documents/users/$(userId));
+        allow update: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(designId) &&
+          isValidSavedDesign(incoming(), existing().ownerId) &&
+          incoming().designId == existing().designId &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          exists(/databases/$(database)/documents/users/$(userId)) &&
+          (
+            isAdmin() ||
+            (
+              isOwner(userId) &&
+              existing().status == 'draft' &&
+              (
+                (incoming().diff(existing()).affectedKeys().hasOnly([
+                  'settingStyle', 'metalType', 'sideStones', 'ringSize', 'engraving',
+                  'settingPriceUsd', 'totalPriceUsd', 'updatedAt'
+                ])) ||
+                (incoming().status in ['commissioned', 'archived'] &&
+                  incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']))
+              )
+            )
+          );
+        allow delete: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(designId) &&
+          (isOwner(userId) || isAdmin()) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+      }
+
+      // Wishlist Subcollection
+      match /wishlist/{sku} {
+        allow get: if isValidId(userId) && isValidId(sku) && (isOwner(userId) || isAdmin());
+        allow list: if isValidId(userId) && (isOwner(userId) || isAdmin());
+        allow create: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(sku) &&
+          isOwner(userId) &&
+          isValidWishlistItem(incoming(), request.auth.uid, sku) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          existsAfter(/databases/$(database)/documents/users/$(userId));
+        allow update: if false;
+        allow delete: if isVerifiedUser() &&
+          isValidId(userId) &&
+          isValidId(sku) &&
+          (isOwner(userId) || isAdmin()) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+      }
+    }
+
+    // 3. Consultation Appointments
+    match /appointments/{appointmentId} {
+      allow get: if isSignedIn() && isValidId(appointmentId) && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow create: if isVerifiedUser() &&
+        isValidId(appointmentId) &&
+        isValidAppointment(incoming(), request.auth.uid) &&
+        incoming().appointmentId == appointmentId &&
+        incoming().status == 'confirmed' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() &&
+        isValidId(appointmentId) &&
+        isValidAppointment(incoming(), existing().ownerId) &&
+        incoming().appointmentId == existing().appointmentId &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() ||
+          (
+            existing().ownerId == request.auth.uid &&
+            existing().status in ['confirmed', 'rescheduled'] &&
+            (
+              (incoming().status == 'rescheduled' &&
+                incoming().diff(existing()).affectedKeys().hasOnly(['dateLabel', 'timeSlot', 'notes', 'status', 'updatedAt'])) ||
+              (incoming().status == 'cancelled' &&
+                incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt']))
+            )
+          )
+        );
+      allow delete: if isAdmin() && isValidId(appointmentId);
+    }
+
+    // 4. Concierge Orders & Line Items Subcollection
+    match /orders/{orderId} {
+      allow get: if isSignedIn() && isValidId(orderId) && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow create: if isVerifiedUser() &&
+        isValidId(orderId) &&
+        isValidOrder(incoming(), request.auth.uid) &&
+        incoming().orderId == orderId &&
+        incoming().status == 'reserved' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() &&
+        isValidId(orderId) &&
+        isValidOrder(incoming(), existing().ownerId) &&
+        incoming().orderId == existing().orderId &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() ||
+          (
+            existing().ownerId == request.auth.uid &&
+            existing().status == 'reserved' &&
+            incoming().status in ['reserved', 'cancelled'] &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['shippingNote', 'status', 'updatedAt'])
+          )
+        );
+      allow delete: if isAdmin() && isValidId(orderId);
+
+      match /items/{itemId} {
+        allow get: if isSignedIn() && isValidId(orderId) && isValidId(itemId) &&
+          (get(/databases/$(database)/documents/orders/$(orderId)).data.ownerId == request.auth.uid || isAdmin());
+        allow list: if isSignedIn() && isValidId(orderId) &&
+          (get(/databases/$(database)/documents/orders/$(orderId)).data.ownerId == request.auth.uid || isAdmin());
+        allow create: if isVerifiedUser() &&
+          isValidId(orderId) &&
+          isValidId(itemId) &&
+          isValidOrderItem(incoming(), orderId, request.auth.uid) &&
+          incoming().itemId == itemId &&
+          incoming().createdAt == request.time &&
+          existsAfter(/databases/$(database)/documents/orders/$(orderId)) &&
+          getAfter(/databases/$(database)/documents/orders/$(orderId)).data.ownerId == request.auth.uid;
+        allow update: if false;
+        allow delete: if isAdmin() && isValidId(orderId) && isValidId(itemId);
+      }
+    }
+
+    // 5. Private Vault Sourcing Requests
+    match /sourcingRequests/{requestId} {
+      allow get: if isSignedIn() && isValidId(requestId) && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow create: if isVerifiedUser() &&
+        isValidId(requestId) &&
+        isValidSourcingRequest(incoming(), request.auth.uid) &&
+        incoming().requestId == requestId &&
+        incoming().status == 'submitted' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isAdmin() &&
+        isValidId(requestId) &&
+        isValidSourcingRequest(incoming(), existing().ownerId) &&
+        incoming().requestId == existing().requestId &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time;
+      allow delete: if isAdmin() && isValidId(requestId);
+    }
+  }
+}
